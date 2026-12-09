@@ -1,0 +1,85 @@
+:root {
+  /* The Illustrated Garden — Core Palette */
+  --color-warm-paper: #f7f3e9;
+  --color-paper-elevated: #fcf9f2;
+  --color-soft-mist: #dce5d9;
+  --color-sage: #a8b69a;
+  --color-moss: #667b59;
+  --color-botanical-ink: #354638;
+  --color-botanical-deep: #263329;
+  --color-apricot: #e8ad83;
+  --color-butter: #f1dea2;
+  --color-dusty-rose: #d9a9a0;
+
+  /* Semantic Surface & Text Tokens (WCAG AA checked against #F7F3E9) */
+  --color-bg: var(--color-warm-paper);
+  --color-surface: var(--color-paper-elevated);
+  --color-surface-tinted: #eff3ec;
+  --color-surface-mist: var(--color-soft-mist);
+  --color-surface-butter: #f7ecc7;
+  --color-surface-rose: #f3e1dd;
+  --color-surface-apricot: #f6e4d5;
+
+  --color-text: var(--color-botanical-ink);
+  --color-text-strong: var(--color-botanical-deep);
+  --color-text-muted: #4a5d4e;
+  --color-text-on-dark: #f7f3e9;
+
+  --color-primary: var(--color-botanical-ink);
+  --color-primary-hover: var(--color-botanical-deep);
+  --color-accent-moss: #4d6243;
+  --color-border: #cfd8c9;
+  --color-border-strong: #93a48a;
+
+  /* Crisis & Emergency Tokens (Clear, calm, high-contrast) */
+  --color-crisis-bg: #f6ebe8;
+  --color-crisis-border: #a35a4c;
+  --color-crisis-ink: #5e261d;
+  --color-crisis-btn: #8f3d30;
+  --color-crisis-btn-hover: #732f24;
+
+  /* Typography — Multilingual English, Hindi & Kannada */
+  --font-serif: 'Lora', 'Noto Serif Devanagari', 'Noto Serif Kannada',
+    'Nirmala UI', Georgia, serif;
+  --font-sans: 'DM Sans', 'Noto Sans Devanagari', 'Noto Sans Kannada',
+    'Nirmala UI', system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Type Scale */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.3125rem;
+  --text-2xl: 1.625rem;
+  --text-3xl: 2.125rem;
+  --text-4xl: clamp(2rem, 4vw, 2.75rem);
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Restrained Radii (Journal feel, avoiding overly bubbly cards) */
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-pill: 999px;
+
+  /* Subtle Journal Elevation */
+  --shadow-soft: 0 2px 10px rgba(53, 70, 56, 0.06);
+  --shadow-card: 0 4px 18px rgba(53, 70, 56, 0.08);
+  --focus-ring: 0 0 0 3px rgba(53, 70, 56, 0.28);
+
+  /* Layout */
+  --container-max: 72rem;
+  --reading-max: 46rem;
+}

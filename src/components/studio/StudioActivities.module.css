@@ -1,0 +1,223 @@
+.panel {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.headerRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.title {
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-2xl);
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.controlsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  align-items: center;
+}
+
+.patternSelect {
+  min-height: 2.5rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--color-border-strong);
+  background-color: var(--color-surface);
+}
+
+.breatheStage {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-4);
+  padding: var(--space-6);
+  background-color: var(--color-surface-tinted);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.breatheCircleOuter {
+  width: 12.5rem;
+  height: 12.5rem;
+  border-radius: 50%;
+  background-color: var(--color-surface-mist);
+  border: 2px solid var(--color-moss);
+  display: grid;
+  place-items: center;
+  transition: transform 900ms ease-in-out, background-color 600ms ease;
+}
+
+.phaseInhale {
+  transform: scale(1.12);
+  background-color: #d2e0cc;
+}
+
+.phaseHold {
+  transform: scale(1.12);
+  background-color: var(--color-surface-butter);
+}
+
+.phaseExhale {
+  transform: scale(0.92);
+  background-color: var(--color-surface-mist);
+}
+
+.phaseRest {
+  transform: scale(0.92);
+  background-color: var(--color-surface-tinted);
+}
+
+.breatheInner {
+  text-align: center;
+  padding: var(--space-3);
+}
+
+.breatheSeconds {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-text-strong);
+}
+
+.breathePhaseLabel {
+  display: block;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.statsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-6);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.stepCard {
+  padding: var(--space-6);
+  background-color: var(--color-surface-tinted);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  display: grid;
+  gap: var(--space-3);
+}
+
+.stepBadge {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-accent-moss);
+}
+
+.stepHeadline {
+  margin: 0;
+  font-size: var(--text-2xl);
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+}
+
+.stepNumber {
+  font-family: var(--font-serif);
+  font-size: 2.25rem;
+  color: var(--color-botanical-ink);
+}
+
+.checklist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-3);
+}
+
+.checkLabel {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-paper-elevated);
+  cursor: pointer;
+}
+
+.checkLabel:hover {
+  border-color: var(--color-border-strong);
+}
+
+.checkbox {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.15rem;
+  accent-color: var(--color-botanical-ink);
+  flex-shrink: 0;
+}
+
+.privacyNotice {
+  padding: var(--space-4);
+  background-color: var(--color-surface-butter);
+  border: 1px solid #d7be75;
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+}
+
+.promptChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.promptChip {
+  text-align: left;
+  padding: 0.5rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-paper-elevated);
+  font-size: var(--text-xs);
+  line-height: 1.4;
+}
+
+.promptChipActive {
+  background-color: var(--color-surface-mist);
+  border-color: var(--color-botanical-ink);
+  font-weight: 600;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 9rem;
+  padding: var(--space-4);
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--color-border-strong);
+  background-color: var(--color-paper-elevated);
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.unsafeBox {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  background-color: var(--color-crisis-bg);
+  border: 1px solid var(--color-crisis-border);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+}

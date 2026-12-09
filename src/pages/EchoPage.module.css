@@ -1,0 +1,154 @@
+.page {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.header {
+  display: grid;
+  gap: var(--space-2);
+  max-width: var(--reading-max);
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-accent-moss);
+}
+
+.title {
+  margin: 0;
+  font-size: var(--text-3xl);
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+.layoutGrid {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.infoStack {
+  display: grid;
+  gap: var(--space-4);
+  align-content: start;
+}
+
+.list {
+  margin: var(--space-2) 0 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: var(--space-1);
+  font-size: var(--text-sm);
+}
+
+.unavailableBox {
+  padding: var(--space-4);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface-butter);
+  border: 1px solid #d7be75;
+  font-size: var(--text-sm);
+}
+
+.chatCard {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.chatTopBar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.suggestedRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.suggestedBtn {
+  text-align: left;
+  padding: 0.45rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-surface-tinted);
+  font-size: var(--text-xs);
+}
+
+.suggestedBtn:hover {
+  background-color: var(--color-surface-mist);
+}
+
+.messages {
+  display: grid;
+  gap: var(--space-4);
+  max-height: 28rem;
+  overflow-y: auto;
+  padding-right: var(--space-1);
+}
+
+.msg {
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  max-width: 92%;
+}
+
+.msgUser {
+  justify-self: end;
+  background-color: var(--color-surface-mist);
+  border-color: var(--color-sage);
+}
+
+.msgAssistant {
+  justify-self: start;
+  background-color: var(--color-paper-elevated);
+}
+
+.distressBanner {
+  padding: var(--space-4);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface-apricot);
+  border: 1px solid var(--color-apricot);
+  display: grid;
+  gap: var(--space-3);
+}
+
+.composer {
+  display: grid;
+  gap: var(--space-3);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border);
+}
+
+.inputRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.input {
+  flex: 1 1 16rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--color-border-strong);
+  background-color: var(--color-paper-elevated);
+}
+
+@media (min-width: 64rem) {
+  .layoutGrid {
+    grid-template-columns: 20rem 1fr;
+    align-items: start;
+  }
+}

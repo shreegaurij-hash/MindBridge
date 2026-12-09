@@ -1,0 +1,342 @@
+{
+  "siteName": "MindBridge",
+  "siteTagline": "Mental Health Awareness & Verified Helpline Directory",
+  "skipToMain": "Skip to main content",
+  "languageLabel": "Language",
+  "nav": {
+    "home": "Home",
+    "pathway": "Pathway",
+    "selfHelp": "Self-Help Studio",
+    "directory": "Helpline Directory",
+    "awareness": "Awareness",
+    "myths": "Myths & Facts",
+    "echo": "Echo",
+    "emergency": "Emergency Support",
+    "menuOpen": "Open navigation menu",
+    "menuClose": "Close navigation menu"
+  },
+  "footer": {
+    "about": "About MindBridge",
+    "scope": "Scope & Limitations",
+    "privacy": "Privacy Information",
+    "sources": "Sources & Verification Policy",
+    "emergency": "Emergency Support",
+    "notice": "MindBridge provides educational mental health information, self-help practices, and verified support directories across India. It is not a medical diagnosis, therapy, or emergency dispatch service.",
+    "quickSupport": "Immediate support in India: Call 112 for emergencies · Call 14416 (Tele-MANAS) for 24/7 mental health support."
+  },
+  "common": {
+    "call112": "Call 112 (Emergency)",
+    "callTeleManas": "Call Tele-MANAS 14416",
+    "openDirectory": "Open Helpline Directory",
+    "learnMore": "Learn more",
+    "backToAll": "Back to all",
+    "reset": "Reset",
+    "exit": "Exit",
+    "close": "Close",
+    "source": "Source",
+    "officialWebsite": "Official website",
+    "lastVerified": "Last verified",
+    "all": "All"
+  },
+  "home": {
+    "heroEyebrow": "An India-focused space for calm understanding and verified support",
+    "heroTitle": "There's always a place to begin.",
+    "heroBody": "Understand what you're going through, explore ways to care for yourself, and find support when you need it.",
+    "primaryAction": "Explore your pathway",
+    "secondaryAction": "Find support",
+    "heroNote": "No account required · Free educational tools · Verified Indian helplines",
+    "pathwayTitle": "Where would you like to begin?",
+    "pathwayIntro": "Choose what fits this moment. Pathway helps you find relevant resources without labels, scores, or judgement.",
+    "exploreTrack": "Explore pathway",
+    "studioTitle": "Self-Help Studio",
+    "studioIntro": "Practical, session-only exercises you can explore at your own pace—including guided breathing, grounding, stress management, sleep habits, and private reflection.",
+    "studioAction": "Visit Self-Help Studio",
+    "directoryTitle": "Verified Helpline Directory across India",
+    "directoryIntro": "Search pan-India and state-level mental health, crisis, women's, and child support services with clear operating hours, ownership labels, and official source links.",
+    "directoryAction": "Search Directory",
+    "awarenessTitle": "Clear reading, without stigma",
+    "awarenessIntro": "Accessible mental health articles and myth-versus-fact guides grounded in public health sources.",
+    "readArticles": "Read Awareness Articles",
+    "readMyths": "Explore Myths & Facts",
+    "closingTitle": "Take one steady step at a time",
+    "closingBody": "Whether you are checking in on your own wellbeing, supporting someone close to you, or looking for a qualified person to talk to, reliable help is worth reaching for."
+  },
+  "pathway": {
+    "eyebrow": "MindBridge Pathway",
+    "title": "Where would you like to begin?",
+    "subtitle": "Select an entry point to discover relevant tools, reading, and verified human support.",
+    "selectPrompt": "Choose one of the four pathways below",
+    "selectedBadge": "Selected pathway",
+    "stepsHeading": "Suggested resources for this pathway",
+    "emergencyNote": "If you or someone nearby is in immediate danger, please go straight to Emergency Support (112) or Tele-MANAS (14416)."
+  },
+  "studio": {
+    "eyebrow": "Self-Help Studio",
+    "title": "Quiet practices for the present moment",
+    "subtitle": "Choose an activity below. Everything here stays in your current browser session—nothing is automatically saved.",
+    "selectActivity": "Choose an activity",
+    "activeLabel": "Active practice",
+    "needHumanSupport": "If an exercise feels uncomfortable or you feel unsafe, you can stop anytime and access Emergency Support (112) or Tele-MANAS (14416).",
+    "breathing": {
+      "patternLabel": "Breathing rhythm",
+      "patternGentle": "Gentle 4–4–6 (Inhale 4s · Hold 4s · Exhale 6s)",
+      "patternBox": "Box 4–4–4–4 (Inhale 4s · Hold 4s · Exhale 4s · Rest 4s)",
+      "start": "Start",
+      "pause": "Pause",
+      "resume": "Resume",
+      "cycles": "Completed cycles",
+      "elapsed": "Session time",
+      "phases": {
+        "ready": "Ready when you are",
+        "inhale": "Breathe in gently",
+        "hold": "Hold softly",
+        "exhale": "Breathe out slowly",
+        "rest": "Rest quietly"
+      }
+    },
+    "grounding": {
+      "stepCounter": "Step {current} of {total}",
+      "nextStep": "Next step",
+      "previousStep": "Previous",
+      "completedTitle": "Grounding complete",
+      "completedBody": "Take a quiet breath and notice how your body feels in the chair or on the floor. You can repeat this anytime or return to other tools.",
+      "steps": [
+        { "count": "5", "sense": "See", "prompt": "Look around slowly and name 5 things you can see right now—for example, a shadow on the wall, a leaf, or the colour of a book." },
+        { "count": "4", "sense": "Touch", "prompt": "Notice 4 things you can physically feel—the texture of your sleeve, your feet resting on the floor, or cool air on your hands." },
+        { "count": "3", "sense": "Hear", "prompt": "Listen for 3 distinct sounds near or far—a ceiling fan, distant traffic, birds, or your own breathing." },
+        { "count": "2", "sense": "Smell", "prompt": "Notice 2 subtle scents in the air around you, or recall a familiar calm scent like rain, tea, or soap." },
+        { "count": "1", "sense": "Taste", "prompt": "Notice 1 taste in your mouth, or take a small sip of water slowly." }
+      ]
+    },
+    "stress": {
+      "heading": "Sorting exam & everyday stress",
+      "intro": "Check off small, practical steps that fit your day. You do not need to finish everything at once.",
+      "items": [
+        "Write down only the top 1–2 tasks that truly need attention today.",
+        "Set a 25-minute focus block followed by a 5-minute away-from-screen break.",
+        "Drink a glass of water and eat a regular meal before pushing through fatigue.",
+        "Mute comparison or noisy group chats for a few hours while studying or working.",
+        "Tell one trusted friend, parent, or teacher if workload feels unmanageable."
+      ],
+      "selectedCount": "{count} of {total} steps noted for today"
+    },
+    "sleep": {
+      "heading": "Gentle evening wind-down",
+      "intro": "Consistent cues help your body recognise it is time to rest. Pick a few practices to try tonight.",
+      "items": [
+        "Dim bright overhead lights 45 minutes before your intended sleep time.",
+        "Step away from news, intense messages, or doomscrolling at least 30 minutes before bed.",
+        "Jot down tomorrow's reminders on paper so your mind does not have to hold them overnight.",
+        "Keep wake-up time roughly steady, even after a restless night.",
+        "If awake and tense after 20–30 minutes, sit up quietly in low light and read something calm."
+      ],
+      "selectedCount": "{count} of {total} evening cues chosen"
+    },
+    "reflection": {
+      "privacyBanner": "Session-only space: Your writing stays only in temporary memory on this screen and disappears when you click Clear/Reset, Exit, or close/refresh this page.",
+      "promptLabel": "Choose a reflection prompt",
+      "prompts": [
+        "What has been weighing on my energy most this week?",
+        "What is one small thing that helped me get through today, even slightly?",
+        "If a close friend were feeling what I feel right now, what gentle words would I offer them?",
+        "Who is one person or support option I could reach out to if this week stays heavy?"
+      ],
+      "textareaLabel": "Your private reflection notes (not saved)",
+      "textareaPlaceholder": "Write freely for yourself here. Nothing is stored or sent...",
+      "clearNotes": "Clear & Reset Notes",
+      "unsafePromptLabel": "Feeling unsafe or in immediate distress while reflecting?"
+    }
+  },
+  "directory": {
+    "eyebrow": "Verified Support across India",
+    "title": "Helpline Directory",
+    "subtitle": "Search verified mental health, crisis, women's, and child support services. Check operating hours and official source links before calling.",
+    "searchLabel": "Search by service, number, language, or city",
+    "searchPlaceholder": "e.g., Tele-MANAS, 14416, Bengaluru, Kannada...",
+    "stateLabel": "State / Coverage",
+    "cityLabel": "City",
+    "categoryLabel": "Support Category",
+    "providerLabel": "Provider Type",
+    "allStates": "All India & States",
+    "allCities": "All Cities",
+    "allCategories": "All Categories",
+    "allProviders": "All Provider Types",
+    "clearFilters": "Clear filters",
+    "resultsCount": "Showing {count} directory entries",
+    "noResults": "No directory entries match those filters. Try clearing one filter or viewing Pan-India 24/7 services like Tele-MANAS (14416).",
+    "callPrimary": "Call {phone}",
+    "alternateNumber": "Alternate: {phone}",
+    "hoursLabel": "Hours",
+    "coverageLabel": "Coverage",
+    "audienceLabel": "Who it supports",
+    "languagesLabel": "Languages",
+    "operatedByLabel": "Operated by",
+    "providerTypes": {
+      "government": "Government-operated",
+      "public_institutional": "Public institutional",
+      "independent_verified": "Independently operated"
+    },
+    "categories": {
+      "mental_health": "Mental health support",
+      "emergency": "Emergency response",
+      "women_safety": "Women's support & safety",
+      "child_support": "Child protection",
+      "crisis_counselling": "Crisis & psychosocial counselling"
+    },
+    "verification": {
+      "verified": "Verified against official source",
+      "pending_verification": "Contact verified · Hours pending confirmation"
+    },
+    "distinctionNote": "Emergency numbers (112) dispatch police, ambulance, and fire response. Mental health helplines (such as Tele-MANAS 14416) provide trained listening and counselling. Not every service listed is a suicide-prevention hotline—please read each description carefully."
+  },
+  "awareness": {
+    "eyebrow": "Mental Health Awareness",
+    "title": "Clear, stigma-free reading",
+    "subtitle": "Educational articles written in everyday language and backed by public health references.",
+    "sourcesHeading": "References & Sources",
+    "readArticle": "Read article",
+    "allArticles": "All awareness articles"
+  },
+  "myths": {
+    "eyebrow": "Myths & Facts",
+    "title": "Separating common myths from grounded facts",
+    "subtitle": "Misunderstandings can stop people from speaking up or seeking help early. Explore evidence-based clarifications below.",
+    "mythLabel": "Common Myth",
+    "factLabel": "Fact",
+    "filterLabel": "Search myths & facts",
+    "filterPlaceholder": "Filter by keyword..."
+  },
+  "echo": {
+    "eyebrow": "Echo · Resource Navigator",
+    "title": "Find MindBridge guides & verified support",
+    "subtitle": "Echo helps you locate educational articles, Self-Help Studio exercises, Pathway tracks, and verified Indian helplines.",
+    "capabilityTitle": "What Echo can and cannot do",
+    "canList": [
+      "Explain mental health concepts in plain language using MindBridge articles",
+      "Point you to Self-Help Studio practices and Pathway tracks",
+      "Locate verified Indian helplines with official source links",
+      "Immediately switch to deterministic Crisis Safety Mode if you feel unsafe"
+    ],
+    "cannotList": [
+      "Echo is not a therapist, counsellor, doctor, or human responder",
+      "Echo cannot diagnose conditions, prescribe treatment, or dispatch emergency services",
+      "Echo does not invent helpline numbers or medical claims"
+    ],
+    "privacyNotice": "Privacy: Messages typed here are not stored in an account or saved permanently. When live AI integration is configured on the server, queries and retrieved MindBridge excerpts are sent only to generate a resource guide. Deterministic Crisis Safety checks run without AI.",
+    "serviceUnavailableTitle": "Live AI generation is currently unavailable",
+    "serviceUnavailableBody": "Server AI credentials are not configured or the backend service is offline. Deterministic Crisis Safety Mode, verified MindBridge resource retrieval, Helpline Directory, and Emergency Support (112 / 14416) continue working normally.",
+    "suggestedTitle": "Try asking Echo",
+    "inputLabel": "Ask about mental health concepts, self-help tools, or verified helplines",
+    "inputPlaceholder": "Type your question here...",
+    "send": "Send",
+    "sending": "Finding resources...",
+    "immediateDangerBtn": "I'm in immediate danger",
+    "clearChat": "Clear conversation",
+    "resourcesFound": "Relevant MindBridge resources",
+    "welcomeMessage": "Hello—I am Echo, MindBridge's automated resource guide. Ask me about mental health articles, self-help exercises, or verified Indian helplines. If you are in immediate danger, please use Emergency Support (112) right away.",
+    "retrievalPrefix": "Here is what I found in MindBridge's verified resources:",
+    "noMatchFallback": "I could not find a specific match for that wording in MindBridge's approved library, and live AI generation is unavailable right now. You can browse the Helpline Directory, explore Pathway, or speak directly with a trained counsellor via Tele-MANAS (14416)."
+  },
+  "crisis": {
+    "level1Badge": "Supportive Check-In",
+    "level1Guidance": "It sounds like you are carrying a lot right now. You do not have to go through everything alone. If helpful, you can try a slow breathing or grounding exercise, talk with someone you trust, or call Tele-MANAS at 14416 anytime.",
+    "level2Title": "Safety Mode Activated — Real Human Support Is Available",
+    "level3Title": "Emergency Mode Activated — Immediate Safety Comes First",
+    "level2Body": [
+      "I'm really sorry things feel this difficult right now. I'm glad you told me.",
+      "You don't have to face this moment alone. Please reach out to a real person who can support you right now.",
+      "If possible, move to a place where another trusted person is present rather than staying by yourself.",
+      "You can call Tele-MANAS at 14416 right now to speak with a trained counsellor for free, 24/7. If you feel unable to stay safe, please call 112 or go to the nearest hospital emergency department."
+    ],
+    "level3Body": [
+      "I'm really sorry things feel this difficult right now. I'm glad you told me.",
+      "I'm concerned about your immediate safety. You don't have to face this moment alone.",
+      "If you might hurt yourself or are in immediate danger, please call 112 now or seek emergency medical help at the nearest hospital.",
+      "If possible, move away from anything you could use to hurt yourself and go somewhere another person is present.",
+      "Is there someone you trust who can come and stay with you? You can also call Tele-MANAS at 14416 to speak with a trained counsellor—in addition to emergency medical help, not instead of it."
+    ],
+    "safetyNote": "Automated chat has paused so you have direct access to real human help. MindBridge cannot monitor you or dispatch emergency responders on your behalf.",
+    "actionsTitle": "Three direct human-connection steps",
+    "action112Desc": "Police, ambulance & urgent medical/safety response (24/7)",
+    "action14416Desc": "Free 24/7 trained mental health counselling across India",
+    "trustedTitle": "3. Contact someone you trust",
+    "trustedDesc": "MindBridge never reads your contacts or location. Enter a number below only if you want to place a call or prepare a message yourself.",
+    "trustedNameLabel": "Trusted person's name (optional)",
+    "trustedPhoneLabel": "Phone number (used only in your current browser tab)",
+    "trustedPhonePlaceholder": "e.g., +91 98XXXXXXXX",
+    "trustedConsentLabel": "I confirm I want to prepare a call or message to this person right now (nothing is stored by MindBridge).",
+    "trustedMessageLabel": "Message you can send or read aloud",
+    "trustedDefaultMessage": "Hi, I am going through a really hard moment right now and do not want to be alone. Could you please call me or come stay with me?",
+    "trustedCallBtn": "Call trusted person",
+    "trustedSmsBtn": "Open SMS app",
+    "trustedCopyBtn": "Copy message",
+    "trustedCopied": "Message copied",
+    "trustedInvalidPhone": "Please enter a valid phone number (at least 6 digits) and check the consent box to place a call or SMS.",
+    "resetSafetyMode": "Return to normal Echo resource navigator (only if you are safe)"
+  },
+  "emergency": {
+    "eyebrow": "Immediate Help",
+    "title": "Emergency Support",
+    "subtitle": "If you or someone with you is in immediate danger, experiencing a medical emergency, or cannot stay safe, connect with human help right away.",
+    "distinctionTitle": "Emergency Response vs. Mental Health Counselling",
+    "distinctionBody": "112 connects police, ambulance, and physical emergency response. Tele-MANAS (14416) connects trained mental health counsellors. Both operate 24/7 across India and are free to call.",
+    "stepsTitle": "Steps if you are at immediate risk",
+    "steps": [
+      "Call 112 right now or go to the nearest hospital emergency department if there is an injury, ingestion, or immediate danger.",
+      "If you can do so safely, move away from anything you could use to hurt yourself.",
+      "Go to a place where another person is present, or ask someone you trust to sit with you.",
+      "Call Tele-MANAS at 14416 to speak with a trained mental health counsellor."
+    ],
+    "buttonLabel": "Emergency Support (112 / 14416)",
+    "modalTitle": "Immediate Emergency Support"
+  },
+  "privacy": {
+    "eyebrow": "Privacy & Data Protection",
+    "title": "How MindBridge handles your privacy",
+    "subtitle": "MindBridge is designed to be useful without accounts, profiles, or silent tracking.",
+    "sections": [
+      {
+        "heading": "1. No accounts, no personal browsing collection",
+        "body": "You do not need to register or log in to use any part of MindBridge. During ordinary browsing, MindBridge does not collect your name, email address, phone number, or location. Only your selected interface language (English, Hindi, or Kannada) is remembered in your browser's local storage."
+      },
+      {
+        "heading": "2. Self-Help Studio reflections stay in temporary screen memory",
+        "body": "Notes you type in the Reflection Prompts activity stay strictly inside temporary React component memory in your current tab. They are never saved to localStorage, cookies, databases, or servers, and are cleared permanently when you click Clear/Reset or close the page."
+      },
+      {
+        "heading": "3. Echo resource navigator & external AI disclosure",
+        "body": "Echo is an automated resource guide—not a clinician—so conversations are NOT protected by doctor-patient or therapist-client privilege. By default, MindBridge does not store Echo chat logs in a database. When server-side AI credentials are configured by a host operator, your current query and retrieved MindBridge resource snippets are sent to the configured AI provider solely to draft a resource-grounded response. Deterministic Crisis Safety Mode runs without sending crisis templates to an AI generator."
+      },
+      {
+        "heading": "4. Trusted-contact helper",
+        "body": "If you choose to enter a trusted person's phone number during Safety or Emergency Mode, MindBridge never accesses your device address book or location. The number is used only inside your browser to construct a standard tel: or sms: link after you check the explicit consent box."
+      }
+    ]
+  },
+  "policy": {
+    "about": {
+      "eyebrow": "About MindBridge",
+      "title": "A quiet, trustworthy starting point for mental health support in India",
+      "paragraphs": [
+        "MindBridge brings together clear mental health education, session-only self-help practices, and a verified directory of Indian helplines and support services.",
+        "It is built around a simple principle: people looking for clarity or support deserve calm, plain language, transparent sourcing, and honest boundaries."
+      ]
+    },
+    "scope": {
+      "eyebrow": "Scope & Limitations",
+      "title": "What MindBridge is—and what it does not replace",
+      "paragraphs": [
+        "MindBridge is an educational awareness platform and verified support directory. It does not provide medical diagnoses, psychological assessments, therapy, prescriptions, or crisis dispatch.",
+        "Echo is an automated navigation tool grounded in MindBridge's approved library. It is not a human counsellor. MindBridge does not claim to monitor users or dispatch emergency responders; a callback or human-responder service would only exist if backed by an established, staffed clinical partnership."
+      ]
+    },
+    "sources": {
+      "eyebrow": "Sources & Verification Policy",
+      "title": "How helpline details and articles are verified",
+      "paragraphs": [
+        "MindBridge never invents helpline numbers, organisations, operating hours, or service capabilities. Every directory listing records its official source URL, provider classification (government-operated, public institutional, or independently operated), last-verified date, and verification status.",
+        "Where specific details (such as daily volunteer shift hours) require direct confirmation from the organisation, MindBridge marks the entry honestly rather than guessing."
+      ]
+    }
+  }
+}

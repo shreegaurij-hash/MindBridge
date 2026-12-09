@@ -1,0 +1,38 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.65rem;
+  border-radius: var(--radius-xs);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface-tinted);
+  color: var(--color-text-strong);
+}
+
+.sage {
+  background-color: var(--color-surface-mist);
+  border-color: var(--color-sage);
+}
+
+.butter {
+  background-color: var(--color-surface-butter);
+  border-color: #d7be75;
+}
+
+.apricot {
+  background-color: var(--color-surface-apricot);
+  border-color: var(--color-apricot);
+}
+
+.rose {
+  background-color: var(--color-surface-rose);
+  border-color: var(--color-dusty-rose);
+}
+
+.crisis {
+  background-color: var(--color-crisis-bg);
+  border-color: var(--color-crisis-border);
+  color: var(--color-crisis-ink);
+}

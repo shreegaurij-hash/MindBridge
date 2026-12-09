@@ -1,0 +1,65 @@
+{
+  "suggestedQuestions": {
+    "en": [
+      "What is Tele-MANAS and how can I call it?",
+      "I'm feeling overwhelmed—what self-help tools are here?",
+      "How can I support a friend who seems struggling?",
+      "Where can I find verified helplines in Karnataka or Maharashtra?",
+      "What are some common myths about mental health?"
+    ],
+    "hi": [
+      "टेली-मानस क्या है और मैं इस पर कॉल कैसे कर सकता/सकती हूँ?",
+      "मैं अभिभूत महसूस कर रहा/रही हूँ—यहाँ कौन-से स्व-सहायता उपकरण हैं?",
+      "मैं किसी परेशान मित्र की मदद कैसे कर सकता/सकती हूँ?",
+      "मुझे कर्नाटक या महाराष्ट्र में सत्यापित हेल्पलाइन कहाँ मिलेंगी?",
+      "मानसिक स्वास्थ्य के बारे में कुछ आम मिथक क्या हैं?"
+    ],
+    "kn": [
+      "ಟೆಲಿ-ಮಾನಸ್ ಎಂದರೇನು ಮತ್ತು ಅದಕ್ಕೆ ಹೇಗೆ ಕರೆ ಮಾಡುವುದು?",
+      "ನನಗೆ ತುಂಬಾ ಒತ್ತಡ ಎನಿಸುತ್ತಿದೆ—ಇಲ್ಲಿ ಯಾವ ಸ್ವ-ಸಹಾಯ ಸಾಧನಗಳಿವೆ?",
+      "ಕಷ್ಟಪಡುತ್ತಿರುವ ಸ್ನೇಹಿತರಿಗೆ ನಾನು ಹೇಗೆ ಸಹಾಯ ಮಾಡಬಹುದು?",
+      "ಕರ್ನಾಟಕ ಅಥವಾ ಮಹಾರಾಷ್ಟ್ರದಲ್ಲಿ ಪರಿಶೀಲಿಸಿದ ಸಹಾಯವಾಣಿಗಳು ಎಲ್ಲಿ ಸಿಗುತ್ತವೆ?",
+      "ಮಾನಸಿಕ ಆರೋಗ್ಯದ ಬಗ್ಗೆ ಕೆಲವು ಸಾಮಾನ್ಯ ತಪ್ಪು ಕಲ್ಪನೆಗಳು ಯಾವುವು?"
+    ]
+  },
+  "guides": [
+    {
+      "id": "guide-tele-manas",
+      "keywords": ["tele-manas", "telemanas", "14416", "counsellor", "helpline", "support", "टेली-मानस", "हेल्पलाइन", "परामर्श", "ಟೆಲಿ-ಮಾನಸ್", "ಸಹಾಯವಾಣಿ"],
+      "response": {
+        "en": "Tele-MANAS is the Government of India's free 24/7 mental health helpline operated by the Ministry of Health and Family Welfare. You can call 14416 or 1800-891-4416 to speak with a trained counsellor in 20 Indian languages, including English, Hindi, and Kannada.",
+        "hi": "टेली-मानस भारत सरकार के स्वास्थ्य एवं परिवार कल्याण मंत्रालय द्वारा संचालित निःशुल्क 24/7 मानसिक स्वास्थ्य हेल्पलाइन है। आप 14416 या 1800-891-4416 पर कॉल करके अंग्रेज़ी, हिंदी और कन्नड़ सहित 20 भारतीय भाषाओं में प्रशिक्षित परामर्शदाता से बात कर सकते हैं।",
+        "kn": "ಟೆಲಿ-ಮಾನಸ್ ಭಾರತ ಸರ್ಕಾರದ ಆರೋಗ್ಯ ಮತ್ತು ಕುಟುಂಬ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯದಿಂದ ನಡೆಸಲ್ಪಡುವ ಉಚಿತ 24/7 ಮಾನಸಿಕ ಆರೋಗ್ಯ ಸಹಾಯವಾಣಿಯಾಗಿದೆ. ಇಂಗ್ಲಿಷ್, ಹಿಂದಿ ಮತ್ತು ಕನ್ನಡ ಸೇರಿದಂತೆ 20 ಭಾರತೀಯ ಭಾಷೆಗಳಲ್ಲಿ ತರಬೇತಿ ಪಡೆದ ಆಪ್ತಸಮಾಲೋಚಕರೊಂದಿಗೆ ಮಾತನಾಡಲು ನೀವು 14416 ಅಥವಾ 1800-891-4416 ಗೆ ಕರೆ ಮಾಡಬಹುದು."
+      },
+      "links": [
+        { "label": { "en": "Open Helpline Directory", "hi": "हेल्पलाइन निर्देशिका खोलें", "kn": "ಸಹಾಯವಾಣಿ ಡೈರೆಕ್ಟರಿ ತೆರೆಯಿರಿ" }, "route": "/directory?q=14416" }
+      ]
+    },
+    {
+      "id": "guide-overwhelmed",
+      "keywords": ["overwhelmed", "breathe", "breathing", "grounding", "stress", "sleep", "exam", "अभिभूत", "तनाव", "साँस", "नींद", "ಒತ್ತಡ", "ಉಸಿರಾಟ", "ನಿದ್ರೆ"],
+      "response": {
+        "en": "When things feel heavy right now, MindBridge's Self-Help Studio has a visual Guided Breathing timer, a step-by-step 5-4-3-2-1 Grounding exercise, Exam & Everyday Stress guidance, Sleep Routine tips, and a private session-only Reflection space. These are educational practices, not medical treatment.",
+        "hi": "यदि अभी मन भारी लग रहा है, तो माइंडब्रिज के सेल्फ-हेल्प स्टूडियो में विज़ुअल श्वास टाइमर, चरण-दर-चरण 5-4-3-2-1 ग्राउंडिंग अभ्यास, परीक्षा और दैनिक तनाव मार्गदर्शन, नींद की दिनचर्या और निजी सत्र-आधारित चिंतन स्थान उपलब्ध हैं। ये शैक्षिक अभ्यास हैं, चिकित्सीय उपचार नहीं।",
+        "kn": "ಈಗ ಮನಸ್ಸು ಭಾರವೆನಿಸಿದರೆ, ಮೈಂಡ್‌ಬ್ರಿಡ್ಜ್‌ನ ಸೆಲ್ಫ್-ಹೆಲ್ಪ್ ಸ್ಟುಡಿಯೋದಲ್ಲಿ ದೃಶ್ಯ ಉಸಿರಾಟದ ಟೈಮರ್, ಹಂತ-ಹಂತದ 5-4-3-2-1 ಗ್ರೌಂಡಿಂಗ್ ಅಭ್ಯಾಸ, ಪರೀಕ್ಷೆ ಮತ್ತು ದೈನಂದಿನ ಒತ್ತಡ ಮಾರ್ಗದರ್ಶನ, ನಿದ್ರೆ ದಿನಚರಿ ಮತ್ತು ಖಾಸಗಿ ಚಿಂತನಾ ಸ್ಥಳ ಲಭ್ಯವಿವೆ."
+      },
+      "links": [
+        { "label": { "en": "Open Self-Help Studio", "hi": "सेल्फ-हेल्प स्टूडियो खोलें", "kn": "ಸೆಲ್ಫ್-ಹೆಲ್ಪ್ ಸ್ಟುಡಿಯೋ ತೆರೆಯಿರಿ" }, "route": "/self-help" },
+        { "label": { "en": "Pathway: Feeling Overwhelmed", "hi": "पाथवे: अभिभूत महसूस करना", "kn": "ಪಾಥ್‌ವೇ: ಒತ್ತಡ ಎನಿಸುತ್ತಿದೆ" }, "route": "/pathway?track=overwhelmed" }
+      ]
+    },
+    {
+      "id": "guide-worried-friend",
+      "keywords": ["friend", "someone", "family", "worried", "listen", "दोस्त", "मित्र", "परिवार", "चिंता", "ಸ್ನೇಹಿತ", "ಕುಟುಂಬ", "ಚಿಂತೆ"],
+      "response": {
+        "en": "Supporting someone starts with calm, non-judgemental listening rather than rushing to fix everything. MindBridge's Pathway ('I'm worried about someone') and our Awareness article outline what to say, what to avoid, and how to connect with 112 or Tele-MANAS (14416) if someone is unsafe.",
+        "hi": "किसी की मदद करने की शुरुआत शांत होकर बिना निर्णय लिए सुनने से होती है। माइंडब्रिज का पाथवे ('मैं किसी की चिंता कर रहा हूँ') और हमारा जागरूकता लेख बताते हैं कि क्या कहें, किन बातों से बचें और असुरक्षित स्थिति में 112 या टेली-मानस (14416) से कैसे जुड़ें।",
+        "kn": "ಬೇರೆಯವರಿಗೆ ಸಹಾಯ ಮಾಡುವುದು ತೀರ್ಪು ನೀಡದೆ ಶಾಂತವಾಗಿ ಕೇಳಿಸಿಕೊಳ್ಳುವುದರಿಂದ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ. ಮೈಂಡ್‌ಬ್ರಿಡ್ಜ್‌ನ ಪಾಥ್‌ವೇ ಮತ್ತು ನಮ್ಮ ಜಾಗೃತಿ ಲೇಖನವು ಏನು ಹೇಳಬೇಕು, ಏನನ್ನು ತಪ್ಪಿಸಬೇಕು ಮತ್ತು ಅಪಾಯದಲ್ಲಿದ್ದಾಗ 112 ಅಥವಾ ಟೆಲಿ-ಮಾನಸ್ (14416) ಅನ್ನು ಹೇಗೆ ಸಂಪರ್ಕಿಸಬೇಕು ಎಂಬುದನ್ನು ವಿವರಿಸುತ್ತದೆ."
+      },
+      "links": [
+        { "label": { "en": "Pathway: Worried About Someone", "hi": "पाथवे: किसी की चिंता", "kn": "ಪಾಥ್‌ವೇ: ಬೇರೊಬ್ಬರ ಬಗ್ಗೆ ಚಿಂತೆ" }, "route": "/pathway?track=worried-about-someone" },
+        { "label": { "en": "Read Supporting Someone Guide", "hi": "सहयोग मार्गदर्शिका पढ़ें", "kn": "ಬೆಂಬಲ ಮಾರ್ಗದರ್ಶಿ ಓದಿ" }, "route": "/awareness?article=supporting-someone" }
+      ]
+    }
+  ]
+}

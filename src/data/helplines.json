@@ -1,0 +1,370 @@
+[
+  {
+    "id": "tele-manas",
+    "name": {
+      "en": "Tele-MANAS (National Tele Mental Health Programme)",
+      "hi": "टेली-मानस (राष्ट्रीय टेली मानसिक स्वास्थ्य कार्यक्रम)",
+      "kn": "ಟೆಲಿ-ಮಾನಸ್ (ರಾಷ್ಟ್ರೀಯ ಟೆಲಿ ಮಾನಸಿಕ ಆರೋಗ್ಯ ಕಾರ್ಯಕ್ರಮ)"
+    },
+    "phone": "14416",
+    "alternatePhone": "1800-891-4416",
+    "telHref": "tel:14416",
+    "providerType": "government",
+    "operatedBy": {
+      "en": "Ministry of Health and Family Welfare (MoHFW), Government of India (with NIMHANS as apex mentoring centre)",
+      "hi": "स्वास्थ्य और परिवार कल्याण मंत्रालय (MoHFW), भारत सरकार (NIMHANS शीर्ष केंद्र के साथ)",
+      "kn": "ಆರೋಗ್ಯ ಮತ್ತು ಕುಟುಂಬ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯ (MoHFW), ಭಾರತ ಸರ್ಕಾರ (NIMHANS ಪ್ರಮುಖ ಕೇಂದ್ರದೊಂದಿಗೆ)"
+    },
+    "category": "mental_health",
+    "description": {
+      "en": "Free 24/7 mental health tele-counselling with trained counsellors, specialist psychologist/psychiatrist referrals, and local care linkage across Indian states and UTs.",
+      "hi": "प्रशिक्षित परामर्शदाताओं के साथ निःशुल्क 24/7 मानसिक स्वास्थ्य टेली-परामर्श, विशेषज्ञ संदर्भ और राज्यों व केंद्र शासित प्रदेशों में स्थानीय देखभाल से जुड़ाव।",
+      "kn": "ತರಬೇತಿ ಪಡೆದ ಆಪ್ತಸಮಾಲೋಚಕರೊಂದಿಗೆ ಉಚಿತ 24/7 ಮಾನಸಿಕ ಆರೋಗ್ಯ ಟೆಲಿ-ಸಮಾಲೋಚನೆ, ತಜ್ಞರ ಸಲಹೆ ಮತ್ತು ರಾಜ್ಯಗಳು ಹಾಗೂ ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳಲ್ಲಿ ಸ್ಥಳೀಯ ಆರೈಕೆ ಸಂಪರ್ಕ."
+    },
+    "audience": {
+      "en": "Anyone in India seeking mental health support for stress, anxiety, low mood, substance concerns, or crisis.",
+      "hi": "तनाव, चिंता, उदासी, व्यसन संबंधी चिंताओं या संकट के लिए मानसिक स्वास्थ्य सहायता चाहने वाला भारत का कोई भी व्यक्ति।",
+      "kn": "ಒತ್ತಡ, ಆತಂಕ, ಮನಸ್ಸಿನ ನೋವು ಅಥವಾ ಸಂಕಟಕ್ಕಾಗಿ ಮಾನಸಿಕ ಆರೋಗ್ಯ ನೆರವು ಬಯಸುವ ಭಾರತದ ಯಾರಾದರೂ."
+    },
+    "hours": {
+      "en": "24/7, toll-free",
+      "hi": "24/7, टोल-फ्री",
+      "kn": "24/7, ಟೋಲ್-ಫ್ರೀ"
+    },
+    "languages": {
+      "en": "20 Indian languages including English, Hindi, and Kannada",
+      "hi": "अंग्रेज़ी, हिंदी और कन्नड़ सहित 20 भारतीय भाषाएँ",
+      "kn": "ಇಂಗ್ಲಿಷ್, ಹಿಂದಿ ಮತ್ತು ಕನ್ನಡ ಸೇರಿದಂತೆ 20 ಭಾರತೀಯ ಭಾಷೆಗಳು"
+    },
+    "scope": "national",
+    "state": "All India",
+    "city": "All India",
+    "officialUrl": "https://telemanas.mohfw.gov.in/",
+    "sourceLabel": "MoHFW / telemanas.mohfw.gov.in",
+    "lastVerified": "2026-12-01",
+    "verificationStatus": "verified",
+    "isEmergencyOnly": false
+  },
+  {
+    "id": "erss-112",
+    "name": {
+      "en": "Emergency Response Support System (ERSS)",
+      "hi": "आपातकालीन प्रतिक्रिया सहायता प्रणाली (ERSS 112)",
+      "kn": "ತುರ್ತು ಪ್ರತಿಕ್ರಿಯೆ ಬೆಂಬಲ ವ್ಯವಸ್ಥೆ (ERSS 112)"
+    },
+    "phone": "112",
+    "alternatePhone": null,
+    "telHref": "tel:112",
+    "providerType": "government",
+    "operatedBy": {
+      "en": "Ministry of Home Affairs, Government of India",
+      "hi": "गृह मंत्रालय, भारत सरकार",
+      "kn": "ಗೃಹ ಸಚಿವಾಲಯ, ಭಾರತ ಸರ್ಕಾರ"
+    },
+    "category": "emergency",
+    "description": {
+      "en": "Single pan-India emergency number connecting police, ambulance/health services, fire, and urgent safety response during immediate physical or medical danger.",
+      "hi": "तत्काल शारीरिक या चिकित्सीय खतरे की स्थिति में पुलिस, एम्बुलेंस/स्वास्थ्य, अग्निशमन और सुरक्षा सहायता को जोड़ने वाला एकल राष्ट्रीय आपातकालीन नंबर।",
+      "kn": "ತಕ್ಷಣದ ದೈಹಿಕ ಅಥವಾ ವೈದ್ಯಕೀಯ ಅಪಾಯದ ಸಂದರ್ಭದಲ್ಲಿ ಪೊಲೀಸ್, ಆಂಬ್ಯುಲೆನ್ಸ್/ಆರೋಗ್ಯ ಸೇವೆ, ಅಗ್ನಿಶಾಮಕ ಮತ್ತು ತುರ್ತು ರಕ್ಷಣೆಯನ್ನು ಸಂಪರ್ಕಿಸುವ ಏಕೈಕ ರಾಷ್ಟ್ರೀಯ ಸಂಖ್ಯೆ."
+    },
+    "audience": {
+      "en": "Anyone facing an immediate life-threatening, medical, or safety emergency in India.",
+      "hi": "भारत में तत्काल जीवन-संकट, चिकित्सीय या सुरक्षा आपातकाल का सामना कर रहा कोई भी व्यक्ति।",
+      "kn": "ಭಾರತದಲ್ಲಿ ತಕ್ಷಣದ ಜೀವಾಪಾಯ, ವೈದ್ಯಕೀಯ ಅಥವಾ ಸುರಕ್ಷತಾ ತುರ್ತು ಪರಿಸ್ಥಿತಿಯಲ್ಲಿರುವ ಯಾರಾದರೂ."
+    },
+    "hours": {
+      "en": "24/7, toll-free across all 36 States & UTs",
+      "hi": "सभी 36 राज्यों और केंद्र शासित प्रदेशों में 24/7, टोल-फ्री",
+      "kn": "ಎಲ್ಲಾ 36 ರಾಜ್ಯಗಳು ಮತ್ತು ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳಲ್ಲಿ 24/7, ಟೋಲ್-ಫ್ರೀ"
+    },
+    "languages": {
+      "en": "Hindi, English, and regional state languages",
+      "hi": "हिंदी, अंग्रेज़ी और राज्य की क्षेत्रीय भाषाएँ",
+      "kn": "ಹಿಂದಿ, ಇಂಗ್ಲಿಷ್ ಮತ್ತು ರಾಜ್ಯಗಳ ಪ್ರಾದೇಶಿಕ ಭಾಷೆಗಳು"
+    },
+    "scope": "national",
+    "state": "All India",
+    "city": "All India",
+    "officialUrl": "https://112.gov.in/",
+    "sourceLabel": "MHA / 112.gov.in",
+    "lastVerified": "2026-12-01",
+    "verificationStatus": "verified",
+    "isEmergencyOnly": true
+  },
+  {
+    "id": "women-helpline-181",
+    "name": {
+      "en": "Women Helpline (181)",
+      "hi": "महिला हेल्पलाइन (181)",
+      "kn": "ಮಹಿಳಾ ಸಹಾಯವಾಣಿ (181)"
+    },
+    "phone": "181",
+    "alternatePhone": null,
+    "telHref": "tel:181",
+    "providerType": "government",
+    "operatedBy": {
+      "en": "Ministry of Women and Child Development (MWCD), Government of India",
+      "hi": "महिला एवं बाल विकास मंत्रालय (MWCD), भारत सरकार",
+      "kn": "ಮಹಿಳಾ ಮತ್ತು ಮಕ್ಕಳ ಅಭಿವೃದ್ಧಿ ಸಚಿವಾಲಯ (MWCD), ಭಾರತ ಸರ್ಕಾರ"
+    },
+    "category": "women_safety",
+    "description": {
+      "en": "24/7 helpline providing crisis intervention, guidance, and referral to One Stop Centres, police, medical aid, and legal support for women facing violence or distress.",
+      "hi": "हिंसा या संकट का सामना कर रही महिलाओं को तत्काल सहायता, मार्गदर्शन और वन स्टॉप सेंटर, पुलिस, चिकित्सा व कानूनी सहायता से जोड़ने वाली 24/7 हेल्पलाइन।",
+      "kn": "ಹಿಂಸೆ ಅಥವಾ ಸಂಕಷ್ಟ ಎದುರಿಸುತ್ತಿರುವ ಮಹಿಳೆಯರಿಗೆ ತಕ್ಷಣದ ನೆರವು, ಮಾರ್ಗದರ್ಶನ ಮತ್ತು ಒನ್ ಸ್ಟಾಪ್ ಕೇಂದ್ರಗಳು, ಪೊಲೀಸ್, ವೈದ್ಯಕೀಯ ಹಾಗೂ ಕಾನೂನು ನೆರವಿನ ಸಂಪರ್ಕ."
+    },
+    "audience": {
+      "en": "Women facing domestic violence, harassment, abuse, or safety distress across India.",
+      "hi": "भारत में घरेलू हिंसा, उत्पीड़न, दुर्व्यवहार या असुरक्षा का सामना कर रही महिलाएँ।",
+      "kn": "ಭಾರತದಲ್ಲಿ ಕೌಟುಂಬಿಕ ಹಿಂಸೆ, ಕಿರುಕುಳ, ದೌರ್ಜನ್ಯ ಅಥವಾ ಸುರಕ್ಷತಾ ಸಂಕಷ್ಟ ಎದುರಿಸುತ್ತಿರುವ ಮಹಿಳೆಯರು."
+    },
+    "hours": {
+      "en": "24/7, toll-free",
+      "hi": "24/7, टोल-फ्री",
+      "kn": "24/7, ಟೋಲ್-ಫ್ರೀ"
+    },
+    "languages": {
+      "en": "State-level regional languages, Hindi, and English",
+      "hi": "राज्य स्तरीय क्षेत्रीय भाषाएँ, हिंदी और अंग्रेज़ी",
+      "kn": "ರಾಜ್ಯ ಮಟ್ಟದ ಪ್ರಾದೇಶಿಕ ಭಾಷೆಗಳು, ಹಿಂದಿ ಮತ್ತು ಇಂಗ್ಲಿಷ್"
+    },
+    "scope": "national",
+    "state": "All India",
+    "city": "All India",
+    "officialUrl": "https://wcd.gov.in/",
+    "sourceLabel": "MWCD / wcd.gov.in",
+    "lastVerified": "2026-12-01",
+    "verificationStatus": "verified",
+    "isEmergencyOnly": false
+  },
+  {
+    "id": "child-helpline-1098",
+    "name": {
+      "en": "Child Helpline (1098)",
+      "hi": "चाइल्ड हेल्पलाइन (1098)",
+      "kn": "ಮಕ್ಕಳ ಸಹಾಯವಾಣಿ (1098)"
+    },
+    "phone": "1098",
+    "alternatePhone": null,
+    "telHref": "tel:1098",
+    "providerType": "government",
+    "operatedBy": {
+      "en": "Ministry of Women and Child Development (Mission Vatsalya), Government of India",
+      "hi": "महिला एवं बाल विकास मंत्रालय (मिशन वात्सल्य), भारत सरकार",
+      "kn": "ಮಹಿಳಾ ಮತ್ತು ಮಕ್ಕಳ ಅಭಿವೃದ್ಧಿ ಸಚಿವಾಲಯ (ಮಿಷನ್ ವಾತ್ಸಲ್ಯ), ಭಾರತ ಸರ್ಕಾರ"
+    },
+    "category": "child_support",
+    "description": {
+      "en": "24/7 emergency outreach and protection helpline for children in need of care, safety, rescue, or urgent support, integrated with State WCD control rooms and ERSS-112.",
+      "hi": "देखभाल, सुरक्षा, बचाव या तत्काल सहायता की आवश्यकता वाले बच्चों के लिए 24/7 हेल्पलाइन, जो राज्य WCD नियंत्रण कक्ष और ERSS-112 से जुड़ी है।",
+      "kn": "ಆರೈಕೆ, ರಕ್ಷಣೆ, ಸುರಕ್ಷತೆ ಅಥವಾ ತುರ್ತು ನೆರವು ಅಗತ್ಯವಿರುವ ಮಕ್ಕಳಿಗಾಗಿ ರಾಜ್ಯ WCD ನಿಯಂತ್ರಣ ಕೊಠಡಿ ಮತ್ತು ERSS-112 ಜೊತೆ ಸಂಪರ್ಕಿತ 24/7 ಸಹಾಯವಾಣಿ."
+    },
+    "audience": {
+      "en": "Children and adolescents in distress, or concerned adults reporting a child needing protection.",
+      "hi": "संकट में पड़े बच्चे और किशोर, या किसी बच्चे की सुरक्षा के लिए मदद माँग रहे वयस्क।",
+      "kn": "ಸಂಕಷ್ಟದಲ್ಲಿರುವ ಮಕ್ಕಳು ಮತ್ತು ಹದಿಹರೆಯದವರು, ಅಥವಾ ಮಗುವಿನ ರಕ್ಷಣೆಗಾಗಿ ನೆರವು ಕೋರುವ ವಯಸ್ಕರು."
+    },
+    "hours": {
+      "en": "24/7, toll-free",
+      "hi": "24/7, टोल-फ्री",
+      "kn": "24/7, ಟೋಲ್-ಫ್ರೀ"
+    },
+    "languages": {
+      "en": "Regional Indian languages, Hindi, and English",
+      "hi": "क्षेत्रीय भारतीय भाषाएँ, हिंदी और अंग्रेज़ी",
+      "kn": "ಪ್ರಾದೇಶಿಕ ಭಾರತೀಯ ಭಾಷೆಗಳು, ಹಿಂದಿ ಮತ್ತು ಇಂಗ್ಲಿಷ್"
+    },
+    "scope": "national",
+    "state": "All India",
+    "city": "All India",
+    "officialUrl": "https://missionvatsalya.wcd.gov.in/",
+    "sourceLabel": "MWCD Mission Vatsalya / missionvatsalya.wcd.gov.in",
+    "lastVerified": "2026-12-01",
+    "verificationStatus": "verified",
+    "isEmergencyOnly": false
+  },
+  {
+    "id": "kiran-1800-599-0019",
+    "name": {
+      "en": "KIRAN Mental Health Rehabilitation Helpline",
+      "hi": "किरण मानसिक स्वास्थ्य पुनर्वास हेल्पलाइन",
+      "kn": "ಕಿರಣ್ ಮಾನಸಿಕ ಆರೋಗ್ಯ ಪುನರ್ವಸತಿ ಸಹಾಯವಾಣಿ"
+    },
+    "phone": "1800-599-0019",
+    "alternatePhone": null,
+    "telHref": "tel:18005990019",
+    "providerType": "government",
+    "operatedBy": {
+      "en": "Department of Empowerment of Persons with Disabilities (DEPwD), Ministry of Social Justice & Empowerment",
+      "hi": "दिव्यांगजन सशक्तिकरण विभाग (DEPwD), सामाजिक न्याय और अधिकारिता मंत्रालय",
+      "kn": "ವಿಕಲಚೇತನರ ಸಬಲೀಕರಣ ಇಲಾಖೆ (DEPwD), ಸಾಮಾಜಿಕ ನ್ಯಾಯ ಮತ್ತು ಸಬಲೀಕರಣ ಸಚಿವಾಲಯ"
+    },
+    "category": "mental_health",
+    "description": {
+      "en": "24/7 toll-free mental health rehabilitation helpline offering early screening, psychological first-aid, distress management, and referrals to mental health professionals.",
+      "hi": "प्रारंभिक जाँच, मनोवैज्ञानिक प्राथमिक सहायता, तनाव प्रबंधन और मानसिक स्वास्थ्य विशेषज्ञों से संपर्क के लिए 24/7 टोल-फ्री हेल्पलाइन।",
+      "kn": "ಆರಂಭಿಕ ತಪಾಸಣೆ, ಮನೋವೈಜ್ಞಾನಿಕ ಪ್ರಥಮ ಚಿಕಿತ್ಸೆ, ಒತ್ತಡ ನಿರ್ವಹಣೆ ಮತ್ತು ತಜ್ಞರ ಸಂಪರ್ಕ ನೀಡುವ 24/7 ಟೋಲ್-ಫ್ರೀ ಸಹಾಯವಾಣಿ."
+    },
+    "audience": {
+      "en": "Individuals and families seeking early mental health support, anxiety/depression guidance, or rehabilitation referrals.",
+      "hi": "प्रारंभिक मानसिक स्वास्थ्य सहायता, चिंता/अवसाद मार्गदर्शन या पुनर्वास संदर्भ चाहने वाले व्यक्ति और परिवार।",
+      "kn": "ಆರಂಭಿಕ ಮಾನಸಿಕ ಆರೋಗ್ಯ ನೆರವು, ಆತಂಕ/ಖಿನ್ನತೆ ಮಾರ್ಗದರ್ಶನ ಅಥವಾ ಪುನರ್ವಸತಿ ಸಲಹೆ ಬಯಸುವ ವ್ಯಕ್ತಿಗಳು ಮತ್ತು ಕುಟುಂಬಗಳು."
+    },
+    "hours": {
+      "en": "24/7, toll-free",
+      "hi": "24/7, टोल-फ्री",
+      "kn": "24/7, ಟೋಲ್-ಫ್ರೀ"
+    },
+    "languages": {
+      "en": "13 Indian languages including English, Hindi, and Kannada",
+      "hi": "अंग्रेज़ी, हिंदी और कन्नड़ सहित 13 भारतीय भाषाएँ",
+      "kn": "ಇಂಗ್ಲಿಷ್, ಹಿಂದಿ ಮತ್ತು ಕನ್ನಡ ಸೇರಿದಂತೆ 13 ಭಾರತೀಯ ಭಾಷೆಗಳು"
+    },
+    "scope": "national",
+    "state": "All India",
+    "city": "All India",
+    "officialUrl": "https://www.disabilityaffairs.gov.in/",
+    "sourceLabel": "DEPwD / disabilityaffairs.gov.in",
+    "lastVerified": "2026-12-01",
+    "verificationStatus": "verified",
+    "isEmergencyOnly": false
+  },
+  {
+    "id": "nimhans-bengaluru",
+    "name": {
+      "en": "NIMHANS Bengaluru (National Institute of Mental Health and Neuro Sciences)",
+      "hi": "निम्हान्स बेंगलुरु (राष्ट्रीय मानसिक स्वास्थ्य और तंत्रिका विज्ञान संस्थान)",
+      "kn": "ನಿಮ್ಹಾನ್ಸ್ ಬೆಂಗಳೂರು (ರಾಷ್ಟ್ರೀಯ ಮಾನಸಿಕ ಆರೋಗ್ಯ ಮತ್ತು ನರವಿಜ್ಞಾನ ಸಂಸ್ಥೆ)"
+    },
+    "phone": "080-26995000",
+    "alternatePhone": "14416",
+    "telHref": "tel:08026995000",
+    "providerType": "public_institutional",
+    "operatedBy": {
+      "en": "Institute of National Importance under Ministry of Health and Family Welfare, Bengaluru",
+      "hi": "स्वास्थ्य और परिवार कल्याण मंत्रालय के अंतर्गत राष्ट्रीय महत्व का संस्थान, बेंगलुरु",
+      "kn": "ಆರೋಗ್ಯ ಮತ್ತು ಕುಟುಂಬ ಕಲ್ಯಾಣ ಸಚಿವಾಲಯದ ಅಡಿಯ ರಾಷ್ಟ್ರೀಯ ಮಹತ್ವದ ಸಂಸ್ಥೆ, ಬೆಂಗಳೂರು"
+    },
+    "category": "mental_health",
+    "description": {
+      "en": "Public tertiary mental health and neurosciences hospital and research institute in Bengaluru, and apex mentoring centre for Tele-MANAS (14416). General enquiry switchboard connects to hospital departments.",
+      "hi": "बेंगलुरु में सार्वजनिक मानसिक स्वास्थ्य और तंत्रिका विज्ञान अस्पताल तथा टेली-मानस (14416) का शीर्ष परामर्श केंद्र। सामान्य पूछताछ नंबर अस्पताल विभागों से जोड़ता है।",
+      "kn": "ಬೆಂಗಳೂರಿನ ಸಾರ್ವಜನಿಕ ಮಾನಸಿಕ ಆರೋಗ್ಯ ಮತ್ತು ನರವಿಜ್ಞಾನ ಆಸ್ಪತ್ರೆ ಹಾಗೂ ಟೆಲಿ-ಮಾನಸ್ (14416) ಪ್ರಮುಖ ಕೇಂದ್ರ. ಸಾಮಾನ್ಯ ವಿಚಾರಣಾ ಸಂಖ್ಯೆಯು ಆಸ್ಪತ್ರೆ ವಿಭಾಗಗಳಿಗೆ ಸಂಪರ್ಕಿಸುತ್ತದೆ."
+    },
+    "audience": {
+      "en": "People seeking clinical mental health care in Bengaluru/Karnataka, or hospital appointment/enquiry guidance.",
+      "hi": "बेंगलुरु/कर्नाटक में नैदानिक मानसिक स्वास्थ्य देखभाल या अस्पताल संबंधी जानकारी चाहने वाले लोग।",
+      "kn": "ಬೆಂಗಳೂರು/ಕರ್ನಾಟಕದಲ್ಲಿ ವೈದ್ಯಕೀಯ ಮಾನಸಿಕ ಆರೋಗ್ಯ ಸೇವೆ ಅಥವಾ ಆಸ್ಪತ್ರೆ ವಿಚಾರಣೆ ಬಯಸುವವರು."
+    },
+    "hours": {
+      "en": "Hospital switchboard (for 24/7 tele-counselling, dial Tele-MANAS 14416)",
+      "hi": "अस्पताल स्विचबोर्ड (24/7 टेली-परामर्श के लिए टेली-मानस 14416 पर कॉल करें)",
+      "kn": "ಆಸ್ಪತ್ರೆ ಸ್ವಿಚ್‌ಬೋರ್ಡ್ (24/7 ಟೆಲಿ-ಸಮಾಲೋಚನೆಗೆ ಟೆಲಿ-ಮಾನಸ್ 14416 ಗೆ ಕರೆ ಮಾಡಿ)"
+    },
+    "languages": {
+      "en": "Kannada, English, Hindi",
+      "hi": "कन्नड़, अंग्रेज़ी, हिंदी",
+      "kn": "ಕನ್ನಡ, ಇಂಗ್ಲಿಷ್, ಹಿಂದಿ"
+    },
+    "scope": "state_city",
+    "state": "Karnataka",
+    "city": "Bengaluru",
+    "officialUrl": "https://www.nimhans.ac.in/",
+    "sourceLabel": "NIMHANS / nimhans.ac.in",
+    "lastVerified": "2026-12-01",
+    "verificationStatus": "verified",
+    "isEmergencyOnly": false
+  },
+  {
+    "id": "tiss-icall",
+    "name": {
+      "en": "iCALL Psychosocial Helpline (TISS)",
+      "hi": "आइकॉल मनोसामाजिक हेल्पलाइन (TISS)",
+      "kn": "ಐಕಾಲ್ ಮನೋಸಾಮಾಜಿಕ ಸಹಾಯವಾಣಿ (TISS)"
+    },
+    "phone": "+91 9152987821",
+    "alternatePhone": "022-25521111",
+    "telHref": "tel:+919152987821",
+    "providerType": "public_institutional",
+    "operatedBy": {
+      "en": "School of Human Ecology, Tata Institute of Social Sciences (TISS), Mumbai",
+      "hi": "मानव पारिस्थितिकी विद्यालय, टाटा सामाजिक विज्ञान संस्थान (TISS), मुंबई",
+      "kn": "ಸ್ಕೂಲ್ ಆಫ್ ಹ್ಯೂಮನ್ ಎಕಾಲಜಿ, ಟಾಟಾ ಇನ್‌ಸ್ಟಿಟ್ಯೂಟ್ ಆಫ್ ಸೋಶಿಯಲ್ ಸೈನ್ಸಸ್ (TISS), ಮುಂಬೈ"
+    },
+    "category": "crisis_counselling",
+    "description": {
+      "en": "Free telephone and email-based psychosocial counselling run by trained mental health professionals from TISS. Supports individuals dealing with emotional distress, family or academic pressure, and relationship concerns.",
+      "hi": "TISS के प्रशिक्षित मानसिक स्वास्थ्य पेशेवरों द्वारा संचालित निःशुल्क फोन और ईमेल (icall@tiss.edu) परामर्श सेवा। भावनात्मक तनाव, शैक्षणिक दबाव और पारिवारिक चिंताओं में सहायता।",
+      "kn": "TISS ನ ತರಬೇತಿ ಪಡೆದ ಮಾನಸಿಕ ಆರೋಗ್ಯ ವೃತ್ತಿಪರರಿಂದ ನಡೆಸಲ್ಪಡುವ ಉಚಿತ ದೂರವಾಣಿ ಮತ್ತು ಇಮೇಲ್ (icall@tiss.edu) ಸಮಾಲೋಚನೆ. ಭಾವನಾತ್ಮಕ ಒತ್ತಡ, ಶೈಕ್ಷಣಿಕ ಮತ್ತು ಕುಟುಂಬದ ಆತಂಕಗಳಿಗೆ ನೆರವು."
+    },
+    "audience": {
+      "en": "Youth, students, and adults seeking free confidential counselling by phone or email (icall@tiss.edu).",
+      "hi": "फोन या ईमेल (icall@tiss.edu) के माध्यम से निःशुल्क परामर्श चाहने वाले युवा, छात्र और वयस्क।",
+      "kn": "ದೂರವಾಣಿ ಅಥವಾ ಇಮೇಲ್ (icall@tiss.edu) ಮೂಲಕ ಉಚಿತ ಸಮಾಲೋಚನೆ ಬಯಸುವ ಯುವಜನರು, ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ವಯಸ್ಕರು."
+    },
+    "hours": {
+      "en": "Monday to Saturday, 8:00 AM – 9:00 PM (some lines till 10:00 PM)",
+      "hi": "सोमवार से शनिवार, सुबह 8:00 बजे – रात 9:00 बजे",
+      "kn": "ಸೋಮವಾರದಿಂದ ಶನಿವಾರ, ಬೆಳಿಗ್ಗೆ 8:00 – ರಾತ್ರಿ 9:00"
+    },
+    "languages": {
+      "en": "English, Hindi, Marathi, and multiple Indian languages",
+      "hi": "अंग्रेज़ी, हिंदी, मराठी और अन्य भारतीय भाषाएँ",
+      "kn": "ಇಂಗ್ಲಿಷ್, ಹಿಂದಿ, ಮರಾಠಿ ಮತ್ತು ಇತರ ಭಾರತೀಯ ಭಾಷೆಗಳು"
+    },
+    "scope": "state_city",
+    "state": "Maharashtra",
+    "city": "Mumbai",
+    "officialUrl": "https://icallhelpline.org/",
+    "sourceLabel": "TISS iCALL / icallhelpline.org",
+    "lastVerified": "2026-12-01",
+    "verificationStatus": "verified",
+    "isEmergencyOnly": false
+  },
+  {
+    "id": "sneha-chennai",
+    "name": {
+      "en": "Sneha India",
+      "hi": "स्नेहा इंडिया",
+      "kn": "ಸ್ನೇಹಾ ಇಂಡಿಯಾ"
+    },
+    "phone": "+91 44 2464 0050",
+    "alternatePhone": "+91 44 2464 0060",
+    "telHref": "tel:+914424640050",
+    "providerType": "independent_verified",
+    "operatedBy": {
+      "en": "Sneha Suicide Prevention Centre (Independent non-profit organisation, Chennai)",
+      "hi": "स्नेहा आत्महत्या रोकथाम केंद्र (स्वतंत्र गैर-लाभकारी संस्था, चेन्नई)",
+      "kn": "ಸ್ನೇಹಾ ಆತ್ಮಹತ್ಯೆ ತಡೆ ಕೇಂದ್ರ (ಸ್ವತಂತ್ರ ಲಾಭರಹಿತ ಸಂಸ್ಥೆ, ಚೆನ್ನೈ)"
+    },
+    "category": "crisis_counselling",
+    "description": {
+      "en": "Non-judgemental emotional support and suicide prevention helpline operated by trained volunteers in Chennai. Note: Please confirm current daily phone hours directly on their website.",
+      "hi": "चेन्नई में प्रशिक्षित स्वयंसेवकों द्वारा संचालित भावनात्मक सहायता और आत्महत्या रोकथाम हेल्पलाइन। नोट: कृपया वर्तमान दैनिक समय उनकी आधिकारिक वेबसाइट पर जांच लें।",
+      "kn": "ಚೆನ್ನೈನಲ್ಲಿ ತರಬೇತಿ ಪಡೆದ ಸ್ವಯಂಸೇವಕರಿಂದ ನಡೆಸಲ್ಪಡುವ ಭಾವನಾತ್ಮಕ ಬೆಂಬಲ ಮತ್ತು ಆತ್ಮಹತ್ಯೆ ತಡೆ ಸಹಾಯವಾಣಿ. ಗಮನಿಸಿ: ಪ್ರಸ್ತುತ ದೈನಂದಿನ ಸಮಯವನ್ನು ಅವರ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+    },
+    "audience": {
+      "en": "People experiencing acute emotional distress or suicidal thoughts who wish to speak with a trained listener.",
+      "hi": "गंभीर भावनात्मक संकट या आत्मघाती विचारों का अनुभव कर रहे लोग जो किसी प्रशिक्षित श्रोता से बात करना चाहते हैं।",
+      "kn": "ತೀವ್ರ ಭಾವನಾತ್ಮಕ ಸಂಕಷ್ಟ ಅಥವಾ ಆತ್ಮಹತ್ಯಾ ಆಲೋಚನೆಗಳನ್ನು ಎದುರಿಸುತ್ತಿರುವವರು."
+    },
+    "hours": {
+      "en": "Daily (Monday – Sunday; check website for current slot hours)",
+      "hi": "प्रतिदिन (सोमवार – रविवार; सटीक समय वेबसाइट पर देखें)",
+      "kn": "ಪ್ರತಿದಿನ (ಸೋಮವಾರ – ಭಾನುವಾರ; ನಿಖರ ಸಮಯವನ್ನು ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ)"
+    },
+    "languages": {
+      "en": "English and Tamil",
+      "hi": "अंग्रेज़ी और तमिल",
+      "kn": "ಇಂಗ್ಲಿಷ್ ಮತ್ತು ತಮಿಳು"
+    },
+    "scope": "state_city",
+    "state": "Tamil Nadu",
+    "city": "Chennai",
+    "officialUrl": "https://snehaindia.org/",
+    "sourceLabel": "Sneha India / snehaindia.org",
+    "lastVerified": "2026-12-01",
+    "verificationStatus": "pending_verification",
+    "isEmergencyOnly": false
+  }
+]

@@ -1,0 +1,99 @@
+{
+  "disclaimer": {
+    "en": "Self-Help Studio offers educational well-being practices for everyday calm and reflection. These exercises do not diagnose, treat, or cure any medical or mental health condition.",
+    "hi": "सेल्फ-हेल्प स्टूडियो दैनिक शांति और चिंतन के लिए शैक्षिक अभ्यास प्रदान करता है। ये अभ्यास किसी भी चिकित्सीय या मानसिक स्वास्थ्य स्थिति का निदान या उपचार नहीं करते हैं।",
+    "kn": "ಸೆಲ್ಫ್-ಹೆಲ್ಪ್ ಸ್ಟುಡಿಯೋ ದೈನಂದಿನ ಶಾಂತಿ ಮತ್ತು ಚಿಂತನೆಗಾಗಿ ಶೈಕ್ಷಣಿಕ ಅಭ್ಯಾಸಗಳನ್ನು ನೀಡುತ್ತದೆ. ಈ ಅಭ್ಯಾಸಗಳು ಯಾವುದೇ ವೈದ್ಯಕೀಯ ಅಥವಾ ಮಾನಸಿಕ ಆರೋಗ್ಯ ಸ್ಥಿತಿಯನ್ನು ಪತ್ತೆಹಚ್ಚುವುದಿಲ್ಲ ಅಥವಾ ಗುಣಪಡಿಸುವುದಿಲ್ಲ."
+  },
+  "activities": [
+    {
+      "id": "breathing",
+      "title": {
+        "en": "Guided Breathing Exercise",
+        "hi": "निर्देशित श्वास अभ्यास",
+        "kn": "ಮಾರ್ಗದರ್ಶಿ ಉಸಿರಾಟದ ಅಭ್ಯಾಸ"
+      },
+      "duration": {
+        "en": "2–4 minutes",
+        "hi": "2–4 मिनट",
+        "kn": "2–4 ನಿಮಿಷಗಳು"
+      },
+      "summary": {
+        "en": "A steady visual pace (4-4-6 or Box breathing) with a gentle timer to help settle physical tension.",
+        "hi": "शारीरिक तनाव को शांत करने के लिए टाइमर के साथ एक स्थिर दृश्य श्वास गति (4-4-6 या बॉक्स ब्रीदिंग)।",
+        "kn": "ದೈಹಿಕ ಒತ್ತಡವನ್ನು ಶಮನಗೊಳಿಸಲು ಟೈಮರ್‌ನೊಂದಿಗೆ ಸ್ಥಿರವಾದ ದೃಶ್ಯ ಉಸಿರಾಟದ ಲಯ (4-4-6 ಅಥವಾ ಬಾಕ್ಸ್ ಬ್ರೀದಿಂಗ್)."
+      }
+    },
+    {
+      "id": "grounding",
+      "title": {
+        "en": "5-4-3-2-1 Grounding Exercise",
+        "hi": "5-4-3-2-1 ग्राउंडिंग अभ्यास",
+        "kn": "5-4-3-2-1 ಗ್ರೌಂಡಿಂಗ್ ಅಭ್ಯಾಸ"
+      },
+      "duration": {
+        "en": "3 minutes",
+        "hi": "3 मिनट",
+        "kn": "3 ನಿಮಿಷಗಳು"
+      },
+      "summary": {
+        "en": "Reveal one sensory step at a time—sight, touch, sound, smell, and taste—to anchor into the present.",
+        "hi": "वर्तमान क्षण से जुड़ने के लिए एक समय में एक संवेदी चरण—दृष्टि, स्पर्श, ध्वनि, गंध और स्वाद—का अभ्यास करें।",
+        "kn": "ಈ ಕ್ಷಣಕ್ಕೆ ಮರಳಲು ಒಂದೊಂದೇ ಇಂದ್ರಿಯದ ಹಂತವನ್ನು—ನೋಟ, ಸ್ಪರ್ಶ, ಶಬ್ದ, ವಾಸನೆ ಮತ್ತು ರುಚಿ—ತೆರೆಯಿರಿ."
+      }
+    },
+    {
+      "id": "stress",
+      "title": {
+        "en": "Exam & Everyday Stress Management",
+        "hi": "परीक्षा और दैनिक तनाव प्रबंधन",
+        "kn": "ಪರೀಕ್ಷೆ ಮತ್ತು ದೈನಂದಿನ ಒತ್ತಡ ನಿರ್ವಹಣೆ"
+      },
+      "duration": {
+        "en": "5 minutes",
+        "hi": "5 मिनट",
+        "kn": "5 ನಿಮಿಷಗಳು"
+      },
+      "summary": {
+        "en": "Practical ways to sort urgent tasks from noise, take structured breaks, and ease study or work overload.",
+        "hi": "जरूरी काम को अलग करने, संतुलित विराम लेने और पढ़ाई या काम के दबाव को कम करने के व्यावहारिक तरीके।",
+        "kn": "ಮುಖ್ಯವಾದ ಕೆಲಸಗಳನ್ನು ಪ್ರತ್ಯೇಕಿಸಲು, ನಿಯಮಿತ ವಿರಾಮ ಪಡೆಯಲು ಮತ್ತು ಓದು ಅಥವಾ ಕೆಲಸದ ಒತ್ತಡ ತಗ್ಗಿಸಲು ಪ್ರಾಯೋಗಿಕ ಮಾರ್ಗಗಳು."
+      }
+    },
+    {
+      "id": "sleep",
+      "title": {
+        "en": "Sleep Routine Guidance",
+        "hi": "नींद की दिनचर्या मार्गदर्शन",
+        "kn": "ನಿದ್ರೆಯ ದಿನಚರಿ ಮಾರ್ಗದರ್ಶನ"
+      },
+      "duration": {
+        "en": "Evening wind-down",
+        "hi": "संध्या विश्राम क्रम",
+        "kn": "ಸಂಜೆಯ ವಿಶ್ರಾಂತಿ ಕ್ರಮ"
+      },
+      "summary": {
+        "en": "An educational wind-down checklist for calmer evenings, steady sleep cues, and screen boundaries.",
+        "hi": "शांत शाम, नियमित नींद के संकेतों और स्क्रीन से दूरी के लिए एक सरल शैक्षिक जाँच सूची।",
+        "kn": "ಶಾಂತ ಸಂಜೆ, ಸ್ಥಿರ ನಿದ್ರೆಯ ಅಭ್ಯಾಸ ಮತ್ತು ಪರದೆಯ ಸಮಯ ಮಿತಿಗಳಿಗಾಗಿ ಸರಳ ಶೈಕ್ಷಣಿಕ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ."
+      }
+    },
+    {
+      "id": "reflection",
+      "title": {
+        "en": "Healthy Coping & Reflection Prompts",
+        "hi": "स्वस्थ सामना और चिंतन प्रश्न",
+        "kn": "ಆರೋಗ್ಯಕರ ನಿಭಾವಣೆ ಮತ್ತು ಚಿಂತನಾ ಪ್ರಶ್ನೆಗಳು"
+      },
+      "duration": {
+        "en": "At your own pace",
+        "hi": "अपनी गति से",
+        "kn": "ನಿಮ್ಮದೇ ವೇಗದಲ್ಲಿ"
+      },
+      "summary": {
+        "en": "Write privately in your browser session only. Entries are never saved, logged, or sent anywhere.",
+        "hi": "केवल अपने वर्तमान ब्राउज़र सत्र में निजी रूप से लिखें। प्रविष्टियाँ कभी सहेजी या भेजी नहीं जातीं।",
+        "kn": "ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಬ್ರೌಸರ್ ಅವಧಿಯಲ್ಲಿ ಮಾತ್ರ ಖಾಸಗಿಯಾಗಿ ಬರೆಯಿರಿ. ಬರಹಗಳನ್ನು ಎಂದಿಗೂ ಉಳಿಸಲಾಗುವುದಿಲ್ಲ ಅಥವಾ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ."
+      }
+    }
+  ]
+}

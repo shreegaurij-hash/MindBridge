@@ -1,0 +1,137 @@
+[
+  {
+    "id": "myth-weakness",
+    "myth": {
+      "en": "Mental health difficulties are a sign of personal weakness or lack of willpower.",
+      "hi": "मानसिक स्वास्थ्य कठिनाइयाँ व्यक्तिगत कमज़ोरी या इच्छाशक्ति की कमी का संकेत हैं।",
+      "kn": "ಮಾನಸಿಕ ಆರೋಗ್ಯದ ತೊಂದರೆಗಳು ವೈಯಕ್ತಿಕ ದೌರ್ಬಲ್ಯ ಅಥವಾ ಇಚ್ಛಾಶಕ್ತಿಯ ಕೊರತೆಯ ಸಂಕೇತ."
+    },
+    "fact": {
+      "en": "Mental health conditions and periods of severe distress arise from complex interactions of biology, life events, trauma, environment, and chronic stress—never from a character flaw.",
+      "hi": "मानसिक स्वास्थ्य स्थितियाँ और गंभीर तनाव जीवविज्ञान, जीवन की घटनाओं, वातावरण और लगातार दबाव के जटिल मेल से उत्पन्न होते हैं—ये किसी चारित्रिक दोष के कारण नहीं होते।",
+      "kn": "ಮಾನಸಿಕ ಆರೋಗ್ಯದ ಸಮಸ್ಯೆಗಳು ಜೀವಶಾಸ್ತ್ರ, ಜೀವನದ ಘಟನೆಗಳು, ಪರಿಸರ ಮತ್ತು ದೀರ್ಘಕಾಲದ ಒತ್ತಡದ ಸಂಕೀರ್ಣ ಸಂಯೋಜನೆಯಿಂದ ಉಂಟಾಗುತ್ತವೆಯೇ ಹೊರತು ವ್ಯಕ್ತಿತ್ವದ ದೋಷದಿಂದಲ್ಲ."
+    },
+    "sourceLabel": "WHO Mental Health Fact Sheet",
+    "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
+  },
+  {
+    "id": "myth-shame",
+    "myth": {
+      "en": "Asking for help means you have failed to cope on your own.",
+      "hi": "मदद माँगने का मतलब है कि आप अपने दम पर स्थिति संभालने में असफल रहे हैं।",
+      "kn": "ಸಹಾಯ ಕೇಳುವುದೆಂದರೆ ನೀವು ಒಬ್ಬರೇ ಪರಿಸ್ಥಿತಿ ನಿಭಾಯಿಸಲು ಸೋತಿದ್ದೀರಿ ಎಂದರ್ಥ."
+    },
+    "fact": {
+      "en": "Seeking support—whether from a trusted friend, family member, physician, or counsellor—is a practical health decision, just as seeking medical care for a persistent fever or injury is.",
+      "hi": "किसी विश्वसनीय मित्र, परिवारजन, डॉक्टर या परामर्शदाता से सहायता लेना एक व्यावहारिक स्वास्थ्य निर्णय है, ठीक वैसे ही जैसे लगातार बुखार या चोट के लिए चिकित्सा सहायता लेना।",
+      "kn": "ನಂಬಿಕಸ್ತ ಸ್ನೇಹಿತರು, ಕುಟುಂಬ, ವೈದ್ಯರು ಅಥವಾ ಆಪ್ತಸಮಾಲೋಚಕರ ನೆರವು ಪಡೆಯುವುದು ಜ್ವರ ಅಥವಾ ಗಾಯಕ್ಕೆ ಚಿಕಿತ್ಸೆ ಪಡೆಯುವಂತೆಯೇ ಒಂದು ಪ್ರಾಯೋಗಿಕ ಆರೋಗ್ಯ ನಿರ್ಧಾರ."
+    },
+    "sourceLabel": "MoHFW Tele-MANAS",
+    "sourceUrl": "https://telemanas.mohfw.gov.in/"
+  },
+  {
+    "id": "myth-backgrounds",
+    "myth": {
+      "en": "Only certain kinds of people experience mental health challenges.",
+      "hi": "केवल कुछ विशेष प्रकार के लोगों को ही मानसिक स्वास्थ्य समस्याएँ होती हैं।",
+      "kn": "ಕೇವಲ ಕೆಲವು ನಿರ್ದಿಷ್ಟ ಜನರಿಗೆ ಮಾತ್ರ ಮಾನಸಿಕ ಆರೋಗ್ಯದ ತೊಂದರೆಗಳು ಬರುತ್ತವೆ."
+    },
+    "fact": {
+      "en": "Mental health difficulties can affect anyone regardless of age, gender, income, education, occupation, or background. Supportive environments and timely care make recovery and management possible across communities.",
+      "hi": "मानसिक स्वास्थ्य कठिनाइयाँ उम्र, लिंग, आय, शिक्षा, पेशे या पृष्ठभूमि की परवाह किए बिना किसी को भी प्रभावित कर सकती हैं।",
+      "kn": "ವಯಸ್ಸು, ಲಿಂಗ, ಆದಾಯ, ಶಿಕ್ಷಣ ಅಥವಾ ಹಿನ್ನೆಲೆಯ ಭೇದವಿಲ್ಲದೆ ಯಾರಿಗಾದರೂ ಮಾನಸಿಕ ಆರೋಗ್ಯದ ತೊಂದರೆಗಳು ಎದುರಾಗಬಹುದು."
+    },
+    "sourceLabel": "World Health Organization",
+    "sourceUrl": "https://www.who.int/health-topics/mental-health"
+  },
+  {
+    "id": "myth-cheerful",
+    "myth": {
+      "en": "If someone smiles, goes to work, or seems cheerful, they cannot be struggling.",
+      "hi": "यदि कोई व्यक्ति मुस्कुराता है, काम पर जाता है या खुश दिखता है, तो वह किसी मानसिक संघर्ष में नहीं हो सकता।",
+      "kn": "ಯಾರಾದರೂ ನಗುತ್ತಿದ್ದರೆ ಅಥವಾ ಕೆಲಸಕ್ಕೆ ಹೋಗುತ್ತಿದ್ದರೆ ಅವರು ಮಾನಸಿಕವಾಗಿ ಕಷ್ಟಪಡುತ್ತಿರಲು ಸಾಧ್ಯವಿಲ್ಲ."
+    },
+    "fact": {
+      "en": "Many people mask distress in public to avoid worry or stigma while feeling exhausted or overwhelmed privately. Gentle check-ins matter even when someone appears 'fine' on the outside.",
+      "hi": "कई लोग चिंता या संकोच से बचने के लिए बाहर से सामान्य दिखते हैं, जबकि भीतर से थकान या भारीपन महसूस कर रहे होते हैं। बाहर से ठीक दिखने वाले लोगों का भी हाल पूछना ज़रूरी है।",
+      "kn": "ಹಲವರು ಕಳಂಕ ಅಥವಾ ಇತರರಿಗೆ ಚಿಂತೆ ಆಗಬಾರದೆಂದು ಹೊರಗೆ ಸಂತೋಷವಾಗಿರುವಂತೆ ಕಂಡರೂ ಒಳಗೆ ತೀವ್ರ ಒತ್ತಡ ಅನುಭವಿಸುತ್ತಿರಬಹುದು."
+    },
+    "sourceLabel": "NIMHANS Public Information",
+    "sourceUrl": "https://www.nimhans.ac.in/"
+  },
+  {
+    "id": "myth-only-crisis",
+    "myth": {
+      "en": "Counselling and professional support are only for people in an extreme crisis.",
+      "hi": "परामर्श और पेशेवर सहायता केवल गंभीर संकट में पड़े लोगों के लिए होती है।",
+      "kn": "ಆಪ್ತಸಮಾಲೋಚನೆ ಮತ್ತು ವೃತ್ತಿಪರ ನೆರವು ಕೇವಲ ತೀವ್ರ ಸಂಕಟದಲ್ಲಿರುವವರಿಗೆ ಮಾತ್ರ."
+    },
+    "fact": {
+      "en": "Early support helps people build coping skills, understand patterns, and prevent everyday stress from escalating. You can reach out for guidance long before things feel unmanageable.",
+      "hi": "समय पर सहायता मिलने से व्यक्ति तनाव से निपटने के कौशल सीख सकता है और रोज़मर्रा के दबाव को बढ़ने से रोक सकता है। स्थिति के नियंत्रण से बाहर जाने से पहले ही मदद ली जा सकती है।",
+      "kn": "ಆರಂಭಿಕ ಹಂತದಲ್ಲೇ ಬೆಂಬಲ ಪಡೆಯುವುದರಿಂದ ಒತ್ತಡ ನಿಭಾಯಿಸುವ ಕೌಶಲ್ಯಗಳನ್ನು ಬೆಳೆಸಿಕೊಳ್ಳಬಹುದು ಮತ್ತು ಸಮಸ್ಯೆ ತೀವ್ರವಾಗುವುದನ್ನು ತಡೆಯಬಹುದು."
+    },
+    "sourceLabel": "TISS iCALL Psychosocial Helpline",
+    "sourceUrl": "https://icallhelpline.org/"
+  },
+  {
+    "id": "myth-talking-worsens",
+    "myth": {
+      "en": "Asking someone directly if they are having thoughts of self-harm will put the idea in their head.",
+      "hi": "किसी से सीधे यह पूछने से कि क्या उनके मन में खुद को नुकसान पहुँचाने के विचार आ रहे हैं, यह विचार उनके मन में आ जाएगा।",
+      "kn": "ಯಾರನ್ನಾದರೂ ಸ್ವಯಂ-ಹಾನಿಯ ಆಲೋಚನೆಗಳಿವೆಯೇ ಎಂದು ನೇರವಾಗಿ ಕೇಳುವುದರಿಂದ ಆ ಆಲೋಚನೆ ಅವರ ಮನಸ್ಸಿನಲ್ಲಿ ಹುಟ್ಟುತ್ತದೆ."
+    },
+    "fact": {
+      "en": "Calm, non-judgemental questions about safety do not create suicidal thoughts—they often relieve isolation and give the person permission to be honest so they can connect with real help.",
+      "hi": "सुरक्षा के बारे में शांत और बिना निर्णय वाले सवाल आत्मघाती विचार पैदा नहीं करते—अक्सर वे अकेलेपन को कम करते हैं और व्यक्ति को ईमानदारी से मदद लेने का अवसर देते हैं।",
+      "kn": "ಸುರಕ್ಷತೆಯ ಬಗ್ಗೆ ಶಾಂತವಾಗಿ ಕೇಳುವುದು ಆತ್ಮಹತ್ಯಾ ಆಲೋಚನೆಗಳನ್ನು ಹುಟ್ಟಿಸುವುದಿಲ್ಲ; ಬದಲಿಗೆ ಅದು ಒಂಟಿತನವನ್ನು ಕಡಿಮೆ ಮಾಡಿ ಸಹಾಯ ಪಡೆಯಲು ದಾರಿ ಮಾಡಿಕೊಡುತ್ತದೆ."
+    },
+    "sourceLabel": "WHO — Suicide Prevention Guidance",
+    "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/suicide"
+  },
+  {
+    "id": "myth-snap-out",
+    "myth": {
+      "en": "People experiencing depression or anxiety can just 'snap out of it' if they try harder.",
+      "hi": "अवसाद या चिंता का अनुभव करने वाले लोग बस थोड़ा और प्रयास करें तो तुरंत ठीक हो सकते हैं।",
+      "kn": "ಖಿನ್ನತೆ ಅಥವಾ ಆತಂಕ ಇರುವವರು ಸ್ವಲ್ಪ ಪ್ರಯತ್ನಿಸಿದರೆ ತಾವಾಗಿಯೇ ಅದರಿಂದ ಹೊರಬರಬಹುದು."
+    },
+    "fact": {
+      "en": "Persistent anxiety and depression involve real changes in sleep, energy, thinking patterns, and stress regulation. Compassion, structured support, and appropriate professional care are far more effective than blame.",
+      "hi": "लगातार चिंता और अवसाद में नींद, ऊर्जा, सोचने के तरीकों और तनाव प्रतिक्रिया में वास्तविक बदलाव शामिल होते हैं। दोष देने के बजाय सहानुभूति और उचित देखभाल मदद करती है।",
+      "kn": "ದೀರ್ಘಕಾಲದ ಆತಂಕ ಮತ್ತು ಖಿನ್ನತೆಯಲ್ಲಿ ನಿದ್ರೆ, ಶಕ್ತಿ ಮತ್ತು ಆಲೋಚನಾ ಕ್ರಮಗಳಲ್ಲಿ ನಿಜವಾದ ಬದಲಾವಣೆಗಳಿರುತ್ತವೆ. ದೂರುವ ಬದಲು ಕರುಣೆ ಮತ್ತು ಸೂಕ್ತ ಆರೈಕೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+    },
+    "sourceLabel": "NIMHANS / MoHFW",
+    "sourceUrl": "https://telemanas.mohfw.gov.in/"
+  },
+  {
+    "id": "myth-youth",
+    "myth": {
+      "en": "Children and teenagers don't experience real emotional distress—it is just drama or exam excuses.",
+      "hi": "बच्चों और किशोरों को वास्तविक भावनात्मक तनाव नहीं होता—यह सिर्फ नाटक या परीक्षा का बहाना है।",
+      "kn": "ಮಕ್ಕಳು ಮತ್ತು ಹದಿಹರೆಯದವರಿಗೆ ನಿಜವಾದ ಭಾವನಾತ್ಮಕ ಸಂಕಷ್ಟವಿರುವುದಿಲ್ಲ—ಅದು ಕೇವಲ ನಾಟಕ ಅಥವಾ ಪರೀಕ್ಷೆಯ ನೆಪ."
+    },
+    "fact": {
+      "en": "Young people navigate intense academic pressure, peer dynamics, social changes, and family expectations. Listening seriously to adolescents and providing early support protects long-term wellbeing.",
+      "hi": "किशोर और युवा तीव्र शैक्षणिक दबाव, साथियों के प्रभाव और पारिवारिक अपेक्षाओं का सामना करते हैं। उनकी बात को गंभीरता से सुनना और समय पर सहयोग देना दीर्घकालिक स्वास्थ्य की रक्षा करता है।",
+      "kn": "ಮಕ್ಕಳು ಮತ್ತು ಯುವಜನರು ತೀವ್ರ ಶೈಕ್ಷಣಿಕ ಒತ್ತಡ ಮತ್ತು ಸಾಮಾಜಿಕ ಬದಲಾವಣೆಗಳನ್ನು ಎದುರಿಸುತ್ತಾರೆ. ಅವರ ಮಾತನ್ನು ಗಂಭೀರವಾಗಿ ಕೇಳುವುದು ದೀರ್ಘಕಾಲದ ಆರೋಗ್ಯವನ್ನು ಕಾಪಾಡುತ್ತದೆ."
+    },
+    "sourceLabel": "MWCD / WHO Adolescent Mental Health",
+    "sourceUrl": "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health"
+  },
+  {
+    "id": "myth-therapy-forever",
+    "myth": {
+      "en": "Seeing a counsellor or mental health specialist means being dependent on treatment forever.",
+      "hi": "परामर्शदाता या मानसिक स्वास्थ्य विशेषज्ञ से मिलने का अर्थ है जीवन भर इलाज पर निर्भर रहना।",
+      "kn": "ಆಪ್ತಸಮಾಲೋಚಕರು ಅಥವಾ ತಜ್ಞರನ್ನು ಭೇಟಿಯಾಗುವುದೆಂದರೆ ಜೀವನಪೂರ್ತಿ ಚಿಕಿತ್ಸೆಯ ಮೇಲೆ ಅವಲಂಬಿತರಾಗುವುದು."
+    },
+    "fact": {
+      "en": "Many people attend short-term counselling or follow-up care for a specific period to build practical strategies, gain clarity, and recover stability.",
+      "hi": "कई लोग व्यावहारिक रणनीतियाँ सीखने, स्पष्टता पाने और स्थिरता लौटाने के लिए एक सीमित अवधि के लिए परामर्श या देखभाल लेते हैं।",
+      "kn": "ಹಲವರು ಪ್ರಾಯೋಗಿಕ ತಂತ್ರಗಳನ್ನು ಕಲಿಯಲು ಮತ್ತು ಸ್ಥಿರತೆ ಮರಳಿ ಪಡೆಯಲು ನಿರ್ದಿಷ್ಟ ಅವಧಿಗೆ ಮಾತ್ರ ಆಪ್ತಸಮಾಲೋಚನೆ ಪಡೆಯುತ್ತಾರೆ."
+    },
+    "sourceLabel": "MoHFW Tele-MANAS",
+    "sourceUrl": "https://telemanas.mohfw.gov.in/"
+  }
+]

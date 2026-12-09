@@ -1,0 +1,464 @@
+{
+  "disclaimer": {
+    "en": "Pathway helps you explore educational information, self-help tools, and verified support services. It is not a clinical assessment, diagnosis, or substitute for professional care.",
+    "hi": "पाथवे आपको शैक्षिक जानकारी, स्व-सहायता उपकरण और सत्यापित सहायता सेवाएँ खोजने में मदद करता है। यह नैदानिक मूल्यांकन, निदान या पेशेवर देखभाल का विकल्प नहीं है।",
+    "kn": "ಪಾಥ್‌ವೇ ಶೈಕ್ಷಣಿಕ ಮಾಹಿತಿ, ಸ್ವ-ಸಹಾಯ ಸಾಧನಗಳು ಮತ್ತು ಪರಿಶೀಲಿಸಿದ ಬೆಂಬಲ ಸೇವೆಗಳನ್ನು ಹುಡುಕಲು ನಿಮಗೆ ನೆರವಾಗುತ್ತದೆ. ಇದು ವೈದ್ಯಕೀಯ ತಪಾಸಣೆ, ರೋಗನಿರ್ಣಯ ಅಥವಾ ವೃತ್ತಿಪರ ಆರೈಕೆಗೆ ಬದಲಿಯಲ್ಲ."
+  },
+  "tracks": [
+    {
+      "id": "overwhelmed",
+      "tone": "sage",
+      "title": {
+        "en": "I'm feeling overwhelmed",
+        "hi": "मैं बहुत अभिभूत महसूस कर रहा/रही हूँ",
+        "kn": "ನನಗೆ ತುಂಬಾ ಒತ್ತಡ ಮತ್ತು ಗೊಂದಲ ಎನಿಸುತ್ತಿದೆ"
+      },
+      "summary": {
+        "en": "Slow down with a gentle breathing pace, step-by-step grounding, or private reflection.",
+        "hi": "धीमी साँस लेने के अभ्यास, चरण-दर-चरण ग्राउंडिंग या निजी चिंतन के साथ थोड़ा ठहरें।",
+        "kn": "ನಿಧಾನವಾದ ಉಸಿರಾಟದ ಅಭ್ಯಾಸ, ಹಂತ-ಹಂತದ ಗ್ರೌಂಡಿಂಗ್ ಅಥವಾ ಖಾಸಗಿ ಚಿಂತನೆಯೊಂದಿಗೆ ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿರಿ."
+      },
+      "intro": {
+        "en": "When everything feels like too much at once, starting with one small physical anchor can help steady the moment. None of these tools replace talking with someone you trust or a professional if distress continues.",
+        "hi": "जब सब कुछ एक साथ बहुत भारी लगने लगे, तो एक छोटे से शारीरिक सहारे से शुरुआत करने से मन को स्थिर करने में मदद मिल सकती है। यदि परेशानी बनी रहे, तो किसी विश्वसनीय व्यक्ति या विशेषज्ञ से बात करें।",
+        "kn": "ಎಲ್ಲವೂ ಒಮ್ಮೆಲೇ ಭಾರ ಎನಿಸಿದಾಗ, ಒಂದು ಸಣ್ಣ ದೈಹಿಕ ಆಧಾರದಿಂದ ಪ್ರಾರಂಭಿಸುವುದು ಮನಸ್ಸನ್ನು ಸ್ಥಿರಗೊಳಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ. ತೊಂದರೆ ಮುಂದುವರಿದರೆ ನಂಬಿಕಸ್ತ ವ್ಯಕ್ತಿ ಅಥವಾ ತಜ್ಞರೊಂದಿಗೆ ಮಾತನಾಡಿ."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Guided Breathing (4-4-6 Pace)",
+            "hi": "निर्देशित श्वास अभ्यास (4-4-6 गति)",
+            "kn": "ಮಾರ್ಗದರ್ಶಿ ಉಸಿರಾಟ (4-4-6 ಲಯ)"
+          },
+          "description": {
+            "en": "Follow an interactive visual breathing timer at your own pace.",
+            "hi": "अपनी गति से इंटरैक्टिव दृश्य श्वास टाइमर का पालन करें।",
+            "kn": "ನಿಮ್ಮದೇ ವೇಗದಲ್ಲಿ ಸಂವಾದಾತ್ಮಕ ಉಸಿರಾಟದ ಟೈಮರ್ ಅನ್ನು ಅನುಸರಿಸಿ."
+          },
+          "route": "/self-help?activity=breathing",
+          "actionLabel": {
+            "en": "Open Breathing Guide",
+            "hi": "श्वास गाइड खोलें",
+            "kn": "ಉಸಿರಾಟದ ಮಾರ್ಗದರ್ಶಿ ತೆರೆಯಿರಿ"
+          }
+        },
+        {
+          "title": {
+            "en": "5-4-3-2-1 Grounding Exercise",
+            "hi": "5-4-3-2-1 ग्राउंडिंग अभ्यास",
+            "kn": "5-4-3-2-1 ಗ್ರೌಂಡಿಂಗ್ ಅಭ್ಯಾಸ"
+          },
+          "description": {
+            "en": "Notice one sensory detail at a time to reconnect with your surroundings.",
+            "hi": "अपने आसपास की चीज़ों से जुड़ने के लिए एक समय में एक संवेदी विवरण पर ध्यान दें।",
+            "kn": "ನಿಮ್ಮ ಸುತ್ತಮುತ್ತಲಿನ ಪರಿಸರದೊಂದಿಗೆ ಮರುಸಂಪರ್ಕ ಸಾಧಿಸಲು ಒಂದೊಂದೇ ಇಂದ್ರಿಯದ ಅನುಭವವನ್ನು ಗಮನಿಸಿ."
+          },
+          "route": "/self-help?activity=grounding",
+          "actionLabel": {
+            "en": "Start Grounding",
+            "hi": "ग्राउंडिंग शुरू करें",
+            "kn": "ಗ್ರೌಂಡಿಂಗ್ ಪ್ರಾರಂಭಿಸಿ"
+          }
+        },
+        {
+          "title": {
+            "en": "Exam & Everyday Stress Guide",
+            "hi": "परीक्षा और दैनिक तनाव मार्गदर्शन",
+            "kn": "ಪರೀಕ್ಷೆ ಮತ್ತು ದೈನಂದಿನ ಒತ್ತಡ ಮಾರ್ಗದರ್ಶನ"
+          },
+          "description": {
+            "en": "Break down heavy workloads into manageable next steps without pressure.",
+            "hi": "अत्यधिक काम के बोझ को बिना दबाव के छोटे, संभालने योग्य चरणों में बाँटें।",
+            "kn": "ಹೆಚ್ಚಾದ ಕೆಲಸದ ಹೊರೆಯನ್ನು ಒತ್ತಡವಿಲ್ಲದೆ ನಿರ್ವಹಿಸಬಹುದಾದ ಸಣ್ಣ ಹಂತಗಳಾಗಿ ವಿಭಜಿಸಿ."
+          },
+          "route": "/self-help?activity=stress",
+          "actionLabel": {
+            "en": "Explore Stress Tools",
+            "hi": "तनाव उपकरण देखें",
+            "kn": "ಒತ್ತಡ ನಿರ್ವಹಣಾ ಸಾಧನಗಳನ್ನು ನೋಡಿ"
+          }
+        },
+        {
+          "title": {
+            "en": "Private Session Reflection",
+            "hi": "निजी सत्र चिंतन",
+            "kn": "ಖಾಸಗಿ ಅವಧಿಯ ಚಿಂತನೆ"
+          },
+          "description": {
+            "en": "Write down what is on your mind privately—nothing is saved or uploaded.",
+            "hi": "अपने मन की बात निजी रूप से लिखें—कुछ भी सहेजा या अपलोड नहीं किया जाता।",
+            "kn": "ನಿಮ್ಮ ಮನಸ್ಸಿನಲ್ಲಿರುವುದನ್ನು ಖಾಸಗಿಯಾಗಿ ಬರೆಯಿರಿ—ಯಾವುದನ್ನೂ ಉಳಿಸಲಾಗುವುದಿಲ್ಲ ಅಥವಾ ಅಪ್‌ಲೋಡ್ ಮಾಡಲಾಗುವುದಿಲ್ಲ."
+          },
+          "route": "/self-help?activity=reflection",
+          "actionLabel": {
+            "en": "Open Reflection Space",
+            "hi": "चिंतन स्थान खोलें",
+            "kn": "ಚಿಂತನಾ ಸ್ಥಳ ತೆರೆಯಿರಿ"
+          }
+        },
+        {
+          "title": {
+            "en": "Speak with a Counsellor (Tele-MANAS 14416)",
+            "hi": "परामर्शदाता से बात करें (टेली-मानस 14416)",
+            "kn": "ಆಪ್ತಸಮಾಲೋಚಕರೊಂದಿಗೆ ಮಾತನಾಡಿ (ಟೆಲಿ-ಮಾನಸ್ 14416)"
+          },
+          "description": {
+            "en": "If feeling overwhelmed persists or feels unsafe, free 24/7 human support is available.",
+            "hi": "यदि अभिभूत महसूस करना बना रहे या असुरक्षित लगे, तो 24/7 निःशुल्क मानवीय सहायता उपलब्ध है।",
+            "kn": "ಒತ್ತಡ ಮುಂದುವರಿದರೆ ಅಥವಾ ಅಸುರಕ್ಷಿತ ಎನಿಸಿದರೆ, ಉಚಿತ 24/7 ಮಾನವ ಬೆಂಬಲ ಲಭ್ಯವಿದೆ."
+          },
+          "route": "/directory",
+          "actionLabel": {
+            "en": "View Verified Helplines",
+            "hi": "सत्यापित हेल्पलाइन देखें",
+            "kn": "ಪರಿಶೀಲಿಸಿದ ಸಹಾಯವಾಣಿಗಳನ್ನು ನೋಡಿ"
+          }
+        }
+      ]
+    },
+    {
+      "id": "understand",
+      "tone": "butter",
+      "title": {
+        "en": "I want to understand my mental health",
+        "hi": "मैं अपने मानसिक स्वास्थ्य को समझना चाहता/चाहती हूँ",
+        "kn": "ನನ್ನ ಮಾನಸಿಕ ಆರೋಗ್ಯವನ್ನು ನಾನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಬಯಸುತ್ತೇನೆ"
+      },
+      "summary": {
+        "en": "Read clear, stigma-free articles and separate common myths from evidence-based facts.",
+        "hi": "सरल, कलंक-मुक्त लेख पढ़ें और आम मिथकों को तथ्यों से अलग करें।",
+        "kn": "ಸರಳ, ಕಳಂಕ-ರಹಿತ ಲೇಖನಗಳನ್ನು ಓದಿ ಮತ್ತು ಸಾಮಾನ್ಯ ತಪ್ಪು ಕಲ್ಪನೆಗಳನ್ನು ಸತ್ಯದಿಂದ ಬೇರ್ಪಡಿಸಿ."
+      },
+      "intro": {
+        "en": "Clear language can take away some of the confusion around emotions, stress, and mental health care. Explore these educational guides without labels or scores.",
+        "hi": "स्पष्ट भाषा भावनाओं, तनाव और मानसिक स्वास्थ्य देखभाल को लेकर होने वाले भ्रम को कम कर सकती है। बिना किसी लेबल या स्कोर के इन शैक्षिक मार्गदर्शिकाओं को देखें।",
+        "kn": "ಸ್ಪಷ್ಟವಾದ ಭಾಷೆಯು ಭಾವನೆಗಳು, ಒತ್ತಡ ಮತ್ತು ಮಾನಸಿಕ ಆರೋಗ್ಯದ ಕುರಿತ ಗೊಂದಲವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತದೆ. ಯಾವುದೇ ಅಂಕಗಳು ಅಥವಾ ಹಣೆಪಟ್ಟಿಗಳಿಲ್ಲದೆ ಈ ಶೈಕ್ಷಣಿಕ ಮಾರ್ಗದರ್ಶಿಗಳನ್ನು ಓದಿ."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Understanding Mental Health",
+            "hi": "मानसिक स्वास्थ्य को समझना",
+            "kn": "ಮಾನಸಿಕ ಆರೋಗ್ಯವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು"
+          },
+          "description": {
+            "en": "How everyday stress, sleep, relationships, and emotional wellbeing interact.",
+            "hi": "दैनिक तनाव, नींद, रिश्ते और भावनात्मक स्वास्थ्य आपस में कैसे जुड़े हैं।",
+            "kn": "ದೈನಂದಿನ ಒತ್ತಡ, ನಿದ್ರೆ, ಸಂಬಂಧಗಳು ಮತ್ತು ಭಾವನಾತ್ಮಕ ಯೋಗಕ್ಷೇಮ ಹೇಗೆ ಪರಸ್ಪರ ಸಂಬಂಧ ಹೊಂದಿವೆ."
+          },
+          "route": "/awareness?article=understanding-mental-health",
+          "actionLabel": {
+            "en": "Read Article",
+            "hi": "लेख पढ़ें",
+            "kn": "ಲೇಖನ ಓದಿ"
+          }
+        },
+        {
+          "title": {
+            "en": "Recognising Distress & Knowing When to Seek Help",
+            "hi": "तनाव की पहचान और सहायता कब लें",
+            "kn": "ಮಾನಸಿಕ ಸಂಕಷ್ಟವನ್ನು ಗುರುತಿಸುವುದು ಮತ್ತು ನೆರವು ಯಾವಾಗ ಪಡೆಯಬೇಕು"
+          },
+          "description": {
+            "en": "Signs that everyday stress may be building up and what support options exist.",
+            "hi": "संकेत कि दैनिक तनाव बढ़ रहा है और कौन-से सहायता विकल्प उपलब्ध हैं।",
+            "kn": "ದೈನಂದಿನ ಒತ್ತಡ ಹೆಚ್ಚುತ್ತಿರುವ ಲಕ್ಷಣಗಳು ಮತ್ತು ಲಭ್ಯವಿರುವ ಬೆಂಬಲ ಆಯ್ಕೆಗಳು."
+          },
+          "route": "/awareness?article=recognising-distress",
+          "actionLabel": {
+            "en": "Read Article",
+            "hi": "लेख पढ़ें",
+            "kn": "ಲೇಖನ ಓದಿ"
+          }
+        },
+        {
+          "title": {
+            "en": "Myths & Facts",
+            "hi": "मिथक और तथ्य",
+            "kn": "ತಪ್ಪು ಕಲ್ಪನೆಗಳು ಮತ್ತು ಸತ್ಯಗಳು"
+          },
+          "description": {
+            "en": "Evidence-grounded responses to common misunderstandings about mental health.",
+            "hi": "मानसिक स्वास्थ्य से जुड़ी आम गलतफहमियों के प्रमाण-आधारित उत्तर।",
+            "kn": "ಮಾನಸಿಕ ಆರೋಗ್ಯದ ಕುರಿತ ಸಾಮಾನ್ಯ ತಪ್ಪು ಕಲ್ಪನೆಗಳಿಗೆ ಪುರಾವೆ-ಆಧಾರಿತ ಉತ್ತರಗಳು."
+          },
+          "route": "/myths-facts",
+          "actionLabel": {
+            "en": "Explore Myths & Facts",
+            "hi": "मिथक और तथ्य देखें",
+            "kn": "ತಪ್ಪು ಕಲ್ಪನೆಗಳು ಮತ್ತು ಸತ್ಯಗಳನ್ನು ನೋಡಿ"
+          }
+        },
+        {
+          "title": {
+            "en": "Sleep Routine & Healthy Coping",
+            "hi": "नींद की दिनचर्या और स्वस्थ सामना करना",
+            "kn": "ನಿದ್ರೆಯ ದಿನಚರಿ ಮತ್ತು ಆರೋಗ್ಯಕರ ನಿಭಾವಣೆ"
+          },
+          "description": {
+            "en": "Gentle, practical educational tools for daily routines.",
+            "hi": "दैनिक दिनचर्या के लिए सरल और व्यावहारिक शैक्षिक उपकरण।",
+            "kn": "ದೈನಂದಿನ ದಿನಚರಿಗಾಗಿ ಸರಳ ಮತ್ತು ಪ್ರಾಯೋಗಿಕ ಶೈಕ್ಷಣಿಕ ಸಾಧನಗಳು."
+          },
+          "route": "/self-help?activity=sleep",
+          "actionLabel": {
+            "en": "View Sleep Guide",
+            "hi": "नींद गाइड देखें",
+            "kn": "ನಿದ್ರೆ ಮಾರ್ಗದರ್ಶಿ ನೋಡಿ"
+          }
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "tone": "apricot",
+      "title": {
+        "en": "I'm looking for support",
+        "hi": "मैं सहायता की तलाश कर रहा/रही हूँ",
+        "kn": "ನಾನು ಬೆಂಬಲ ಮತ್ತು ನೆರವನ್ನು ಹುಡುಕುತ್ತಿದ್ದೇನೆ"
+      },
+      "summary": {
+        "en": "Find verified helplines across India, Tele-MANAS details, and immediate emergency guidance.",
+        "hi": "भारत भर में सत्यापित हेल्पलाइन, टेली-मानस विवरण और तत्काल आपातकालीन मार्गदर्शन प्राप्त करें।",
+        "kn": "ಭಾರತದಾದ್ಯಂತ ಪರಿಶೀಲಿಸಿದ ಸಹಾಯವಾಣಿಗಳು, ಟೆಲಿ-ಮಾನಸ್ ವಿವರಗಳು ಮತ್ತು ತಕ್ಷಣದ ತುರ್ತು ಮಾರ್ಗದರ್ಶನವನ್ನು ಪಡೆಯಿರಿ."
+      },
+      "intro": {
+        "en": "Reaching out to another person takes courage. MindBridge lists verified government, institutional, and independent helplines with clear operating hours and official source links.",
+        "hi": "किसी और से मदद माँगने में साहस लगता है। माइंडब्रिज स्पष्ट समय और आधिकारिक स्रोत लिंक के साथ सत्यापित सरकारी, संस्थागत और स्वतंत्र हेल्पलाइन सूचीबद्ध करता है।",
+        "kn": "ಇನ್ನೊಬ್ಬರ ಸಹಾಯ ಕೇಳುವುದಕ್ಕೆ ಧೈರ್ಯ ಬೇಕು. ಮೈಂಡ್‌ಬ್ರಿಡ್ಜ್ ಸ್ಪಷ್ಟ ಸಮಯ ಮತ್ತು ಅಧಿಕೃತ ಮೂಲ ಕೊಂಡಿಗಳೊಂದಿಗೆ ಪರಿಶೀಲಿಸಿದ ಸರ್ಕಾರಿ, ಸಾಂಸ್ಥಿಕ ಮತ್ತು ಸ್ವತಂತ್ರ ಸಹಾಯವಾಣಿಗಳನ್ನು ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ."
+      },
+      "steps": [
+        {
+          "title": {
+            "en": "Search Pan-India Helpline Directory",
+            "hi": "अखिल भारतीय हेल्पलाइन निर्देशिका खोजें",
+            "kn": "ಅಖಿಲ ಭಾರತ ಸಹಾಯವಾಣಿ ಡೈರೆಕ್ಟರಿ ಹುಡುಕಿ"
+          },
+          "description": {
+            "en": "Filter verified services by state, city, language, and type of support.",
+            "hi": "राज्य, शहर, भाषा और सहायता के प्रकार के अनुसार सत्यापित सेवाएँ खोजें।",
+            "kn": "ರಾಜ್ಯ, ನಗರ, ಭಾಷೆ ಮತ್ತು ಬೆಂಬಲದ ಪ್ರಕಾರದ ಮೂಲಕ ಪರಿಶೀಲಿಸಿದ ಸೇವೆಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ."
+          },
+          "route": "/directory",
+          "actionLabel": {
+            "en": "Open Directory",
+            "hi": "निर्देशिका खोलें",
+            "kn": "ಡೈರೆಕ್ಟರಿ ತೆರೆಯಿರಿ"
+          }
+        },
+        {
+          "title": {
+            "en": "Tele-MANAS National Helpline (14416)",
+            "hi": "टेली-मानस राष्ट्रीय हेल्पलाइन (14416)",
+            "kn": "ಟೆಲಿ-ಮಾನಸ್ ರಾಷ್ಟ್ರೀಯ ಸಹಾಯವಾಣಿ (14416)"
+          },
+          "description": {
+            "en": "24/7 free mental health counselling by phone in 20 Indian languages, operated by MoHFW.",
+            "hi": "स्वास्थ्य मंत्रालय द्वारा संचालित, 20 भारतीय भाषाओं में 24/7 निःशुल्क फोन परामर्श।",
+            "kn": "ಆರೋಗ್ಯ ಸಚಿವಾಲಯದಿಂದ ನಡೆಸಲ್ಪಡುವ, 20 ಭಾರತೀಯ ಭಾಷೆಗಳಲ್ಲಿ 24/7 ಉಚಿತ ದೂರವಾಣಿ ಸಮಾಲೋಚನೆ."
+          },
+          "route": "/directory?q=14416",
+          "actionLabel": {
+            "en": "See Tele-MANAS Details",
+            "hi": "टेली-मानस विवरण देखें",
+            "kn": "ಟೆಲಿ-ಮಾನಸ್ ವಿವರಗಳನ್ನು ನೋಡಿ"
+          }
+        },
+        {
+          "title": {
+            "en": "Immediate Danger & Emergency Support (112)",
+            "hi": "तत्काल खतरा और आपातकालीन सहायता (112)",
+            "kn": "ತಕ್ಷಣದ ಅಪಾಯ ಮತ್ತು ತುರ್ತು ಬೆಂಬಲ (112)"
+          },
+          "description": {
+            "en": "Direct emergency response guidance if you or someone near you is in physical danger.",
+            "hi": "यदि आप या आपके पास कोई व्यक्ति शारीरिक खतरे में है, तो तत्काल आपातकालीन मार्गदर्शन।",
+            "kn": "ನೀವು ಅಥವಾ ನಿಮ್ಮ ಹತ್ತಿರವಿರುವವರು ದೈಹಿಕ ಅಪಾಯದಲ್ಲಿದ್ದರೆ ತಕ್ಷಣದ ತುರ್ತು ಪ್ರತಿಕ್ರಿಯೆ ಮಾರ್ಗದರ್ಶನ."
+          },
+          "route": "/emergency",
+          "actionLabel": {
+            "en": "Open Emergency Support",
+            "hi": "आपातकालीन सहायता खोलें",
+            "kn": "ತುರ್ತು ಬೆಂಬಲ ತೆರೆಯಿರಿ"
+          }
+        },
+        {
+          "title": {
+            "en": "Ask Echo About MindBridge Resources",
+            "hi": "माइंडब्रिज संसाधनों के बारे में इको से पूछें",
+            "kn": "ಮೈಂಡ್‌ಬ್ರಿಡ್ಜ್ ಸಂಪನ್ಮೂಲಗಳ ಬಗ್ಗೆ ಎಕೋವನ್ನು ಕೇಳಿ"
+          },
+          "description": {
+            "en": "Get guided links to verified helplines and reading materials (not clinical advice).",
+            "hi": "सत्यापित हेल्पलाइन और पठन सामग्री के सीधे लिंक प्राप्त करें (चिकित्सीय सलाह नहीं)।",
+            "kn": "ಪರಿಶೀಲಿಸಿದ ಸಹಾಯವಾಣಿಗಳು ಮತ್ತು ಓದುವ ಸಾಮಗ್ರಿಗಳಿಗೆ ಮಾರ್ಗದರ್ಶಿ ಕೊಂಡಿಗಳನ್ನು ಪಡೆಯಿರಿ (ವೈದ್ಯಕೀಯ ಸಲಹೆಯಲ್ಲ)."
+          },
+          "route": "/echo",
+          "actionLabel": {
+            "en": "Open Echo",
+            "hi": "इको खोलें",
+            "kn": "ಎಕೋ ತೆರೆಯಿರಿ"
+          }
+        }
+      ]
+    },
+    {
+      "id": "worried-about-someone",
+      "tone": "rose",
+      "title": {
+        "en": "I'm worried about someone",
+        "hi": "मैं किसी की चिंता कर रहा/रही हूँ",
+        "kn": "ನನಗೆ ಬೇರೊಬ್ಬರ ಬಗ್ಗೆ ಚಿಂತೆಯಾಗುತ್ತಿದೆ"
+      },
+      "summary": {
+        "en": "Learn how to listen without judgement, what to say, and what to do if someone is in danger.",
+        "hi": "बिना निर्णय लिए सुनना, क्या कहें और क्या न कहें, तथा तत्काल खतरे की स्थिति में क्या करें—यह जानें।",
+        "kn": "ತೀರ್ಪು ನೀಡದೆ ಕೇಳಿಸಿಕೊಳ್ಳುವುದು ಹೇಗೆ, ಏನು ಹೇಳಬೇಕು ಮತ್ತು ಯಾರಾದರೂ ಅಪಾಯದಲ್ಲಿದ್ದರೆ ಏನು ಮಾಡಬೇಕು ಎಂಬುದನ್ನು ತಿಳಿಯಿರಿ."
+      },
+      "intro": {
+        "en": "When someone you care about seems withdrawn, overwhelmed, or unsafe, you do not need to have all the answers. Presence, steady listening, and helping them connect with qualified support matter.",
+        "hi": "जब आपका कोई परिचित व्यक्ति परेशान, अलग-थलग या असुरक्षित लगे, तो आपके पास हर सवाल का जवाब होना ज़रूरी नहीं है। साथ रहना, ध्यान से सुनना और योग्य सहायता से जोड़ना महत्वपूर्ण है।",
+        "kn": "ನಿಮಗೆ ಬೇಕಾದವರು ನೊಂದಿರುವಂತೆ ಅಥವಾ ಅಸುರಕ್ಷಿತವಾಗಿರುವಂತೆ ಕಂಡಾಗ, ನಿಮ್ಮ ಬಳಿ ಎಲ್ಲಾ ಉತ್ತರಗಳಿರಬೇಕಾಗಿಲ್ಲ. ಜೊತೆಗಿರುವುದು, ಶಾಂತವಾಗಿ ಕೇಳಿಸಿಕೊಳ್ಳುವುದು ಮತ್ತು ಸೂಕ್ತ ನೆರವಿನೊಂದಿಗೆ ಸಂಪರ್ಕಿಸಲು ಸಹಾಯ ಮಾಡುವುದು ಮುಖ್ಯ."
+      },
+      "guidanceCards": [
+        {
+          "heading": {
+            "en": "How to approach & listen without judgement",
+            "hi": "बिना किसी निर्णय के पास कैसे जाएँ और सुनें",
+            "kn": "ತೀರ್ಪು ನೀಡದೆ ಹತ್ತಿರ ಹೋಗಿ ಕೇಳಿಸಿಕೊಳ್ಳುವುದು ಹೇಗೆ"
+          },
+          "points": {
+            "en": [
+              "Choose a quiet, private moment with no rush.",
+              "Share gentle observations ('I noticed you seemed quiet lately') rather than accusations.",
+              "Allow silences without rushing to fix everything immediately.",
+              "Focus on understanding how they feel rather than debating whether their worry is logical."
+            ],
+            "hi": [
+              "बिना जल्दबाज़ी के एक शांत और निजी समय चुनें।",
+              "दोष देने के बजाय सहज अवलोकन साझा करें ('मैंने देखा कि आप कुछ दिनों से चुप हैं')।",
+              "हर समस्या को तुरंत ठीक करने की जल्दी किए बिना उनकी बात पूरी होने दें।",
+              "तर्क करने के बजाय यह समझने पर ध्यान दें कि वे कैसा महसूस कर रहे हैं।"
+            ],
+            "kn": [
+              "ತರಾತುರಿಯಿಲ್ಲದ ಶಾಂತ ಮತ್ತು ಖಾಸಗಿ ಸಮಯವನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+              "ದೂರುವ ಬದಲು ಕಾಳಜಿಯುಳ್ಳ ಗಮನವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ ('ನೀವು ಇತ್ತೀಚೆಗೆ ಮೌನವಾಗಿದ್ದೀರಿ ಅನಿಸಿತು').",
+              "ಎಲ್ಲವನ್ನೂ ತಕ್ಷಣ ಸರಿಪಡಿಸಲು ಧಾವಿಸದೆ ಅವರು ಮಾತನಾಡುವಾಗ ಮಧ್ಯೆ ತಡೆಯದೆ ಕೇಳಿಸಿಕೊಳ್ಳಿ.",
+              "ಅವರ ಆತಂಕ ಸರಿ ಇದೆಯೇ ಎಂದು ವಾದಿಸುವ ಬದಲು ಅವರಿಗೆ ಹೇಗೆ ಅನಿಸುತ್ತಿದೆ ಎಂಬುದನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "en": "What to say & what to avoid",
+            "hi": "क्या कहें और किन बातों से बचें",
+            "kn": "ಏನು ಹೇಳಬೇಕು ಮತ್ತು ಏನನ್ನು ತಪ್ಪಿಸಬೇಕು"
+          },
+          "points": {
+            "en": [
+              "Helpful: 'You do not have to carry this alone. I am here to listen, and we can look at support together.'",
+              "Helpful: 'Would you like me to sit with you while you call Tele-MANAS (14416) or a doctor?'",
+              "Avoid: 'Others have it worse', 'Just stay positive', or 'Snap out of it'—these can increase isolation.",
+              "Avoid promising total secrecy if someone shares that they are at immediate risk of harming themselves."
+            ],
+            "hi": [
+              "मददगार: 'आपको यह अकेले नहीं झेलना है। मैं सुनने के लिए हूँ, हम साथ मिलकर सहायता देख सकते हैं।'",
+              "मददगार: 'क्या आप चाहेंगे कि जब आप टेली-मानस (14416) या डॉक्टर को कॉल करें तो मैं आपके पास बैठूँ?'",
+              "बचें: 'दूसरों की स्थिति और खराब है', 'बस सकारात्मक सोचो'—ऐसी बातें अकेलापन बढ़ा सकती हैं।",
+              "यदि कोई खुद को नुकसान पहुँचाने के तत्काल जोखिम की बात बताए, तो इसे पूरी तरह गुप्त रखने का वादा न करें।"
+            ],
+            "kn": [
+              "ಸಹಾಯಕ: 'ಇದನ್ನು ನೀವು ಒಬ್ಬರೇ ಹೊರಬೇಕಾಗಿಲ್ಲ. ನಾನು ಕೇಳಲು ಇಲ್ಲಿದ್ದೇನೆ, ನಾವು ಒಟ್ಟಿಗೆ ಬೆಂಬಲವನ್ನು ನೋಡೋಣ.'",
+              "ಸಹಾಯಕ: 'ನೀವು ಟೆಲಿ-ಮಾನಸ್ (14416) ಅಥವಾ ವೈದ್ಯರಿಗೆ ಕರೆ ಮಾಡುವಾಗ ನಾನು ನಿಮ್ಮ ಪಕ್ಕದಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳಲೇ?'",
+              "ತಪ್ಪಿಸಿ: 'ಬೇರೆಯವರಿಗೆ ಇದಕ್ಕಿಂತ ಕಷ್ಟವಿದೆ', 'ಸಕಾರಾತ್ಮಕವಾಗಿ ಯೋಚಿಸಿ'—ಇವು ಒಂಟಿತನವನ್ನು ಹೆಚ್ಚಿಸಬಹುದು.",
+              "ಯಾರಾದರೂ ತಮಗೆ ತಾವೇ ಹಾನಿ ಮಾಡಿಕೊಳ್ಳುವ ತಕ್ಷಣದ ಅಪಾಯದಲ್ಲಿದ್ದರೆ ಅದನ್ನು ಸಂಪೂರ್ಣ ರಹಸ್ಯವಾಗಿಡುವ ಭರವಸೆ ನೀಡಬೇಡಿ."
+            ]
+          }
+        },
+        {
+          "heading": {
+            "en": "If someone is in immediate danger",
+            "hi": "यदि कोई व्यक्ति तत्काल खतरे में है",
+            "kn": "ಯಾರಾದರೂ ತಕ್ಷಣದ ಅಪಾಯದಲ್ಲಿದ್ದರೆ"
+          },
+          "points": {
+            "en": [
+              "Do not leave them alone if it is safe for you to stay with them.",
+              "Call 112 (Emergency Response Support System) or take them to the nearest hospital emergency department.",
+              "Calmly help move away items that could cause immediate harm, if safe to do so.",
+              "For mental health guidance alongside emergency steps, call Tele-MANAS at 14416."
+            ],
+            "hi": [
+              "यदि सुरक्षित हो, तो उन्हें अकेला न छोड़ें और उनके पास रहें।",
+              "112 (आपातकालीन सहायता) पर कॉल करें या उन्हें निकटतम अस्पताल के आपातकालीन विभाग में ले जाएँ।",
+              "यदि सुरक्षित हो, तो ऐसी वस्तुओं को शांति से दूर कर दें जिनसे तुरंत नुकसान हो सकता है।",
+              "आपातकालीन कदमों के साथ मानसिक स्वास्थ्य मार्गदर्शन के लिए टेली-मानस 14416 पर कॉल करें।"
+            ],
+            "kn": [
+              "ನಿಮಗೆ ಸುರಕ್ಷಿತವಾಗಿದ್ದರೆ ಅವರನ್ನು ಒಬ್ಬಂಟಿಯಾಗಿ ಬಿಡಬೇಡಿ, ಜೊತೆಯಲ್ಲಿರಿ.",
+              "112 (ತುರ್ತು ಸಹಾಯವಾಣಿ) ಗೆ ಕರೆ ಮಾಡಿ ಅಥವಾ ಹತ್ತಿರದ ಆಸ್ಪತ್ರೆಯ ತುರ್ತು ಚಿಕಿತ್ಸಾ ವಿಭಾಗಕ್ಕೆ ಕರೆದೊಯ್ಯಿರಿ.",
+              "ಸುರಕ್ಷಿತವಾಗಿದ್ದರೆ, ತಕ್ಷಣ ಹಾನಿ ಮಾಡಬಹುದಾದ ವಸ್ತುಗಳನ್ನು ಶಾಂತವಾಗಿ ದೂರವಿಡಿ.",
+              "ತುರ್ತು ಕ್ರಮಗಳ ಜೊತೆಗೆ ಮಾನಸಿಕ ಆರೋಗ್ಯ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಟೆಲಿ-ಮಾನಸ್ 14416 ಗೆ ಕರೆ ಮಾಡಿ."
+            ]
+          }
+        }
+      ],
+      "steps": [
+        {
+          "title": {
+            "en": "Read Full Guide: Supporting Someone Struggling",
+            "hi": "पूरा लेख पढ़ें: किसी परेशान व्यक्ति की मदद कैसे करें",
+            "kn": "ಪೂರ್ಣ ಮಾರ್ಗದರ್ಶಿ ಓದಿ: ಕಷ್ಟದಲ್ಲಿರುವವರಿಗೆ ಬೆಂಬಲ ನೀಡುವುದು ಹೇಗೆ"
+          },
+          "description": {
+            "en": "In-depth guidance for family members, friends, and peers.",
+            "hi": "परिवार, मित्रों और सहकर्मियों के लिए विस्तृत मार्गदर्शन।",
+            "kn": "ಕುಟುಂಬ ಸದಸ್ಯರು, ಸ್ನೇಹಿತರು ಮತ್ತು ಸಹೋದ್ಯೋಗಿಗಳಿಗೆ ವಿವರವಾದ ಮಾರ್ಗದರ್ಶನ."
+          },
+          "route": "/awareness?article=supporting-someone",
+          "actionLabel": {
+            "en": "Read Article",
+            "hi": "लेख पढ़ें",
+            "kn": "ಲೇಖನ ಓದಿ"
+          }
+        },
+        {
+          "title": {
+            "en": "Find Verified Helplines Together",
+            "hi": "सत्यापित हेल्पलाइन साथ देखें",
+            "kn": "ಪರಿಶೀಲಿಸಿದ ಸಹಾಯವಾಣಿಗಳನ್ನು ಒಟ್ಟಿಗೆ ನೋಡಿ"
+          },
+          "description": {
+            "en": "Look up Tele-MANAS (14416) or regional services across India.",
+            "hi": "टेली-मानस (14416) या भारत भर की क्षेत्रीय सेवाओं की जानकारी देखें।",
+            "kn": "ಟೆಲಿ-ಮಾನಸ್ (14416) ಅಥವಾ ಭಾರತದಾದ್ಯಂತ ಇರುವ ಪ್ರಾದೇಶಿಕ ಸೇವೆಗಳನ್ನು ನೋಡಿ."
+          },
+          "route": "/directory",
+          "actionLabel": {
+            "en": "Open Directory",
+            "hi": "निर्देशिका खोलें",
+            "kn": "ಡೈರೆಕ್ಟರಿ ತೆರೆಯಿರಿ"
+          }
+        },
+        {
+          "title": {
+            "en": "Immediate Emergency Guidance (112)",
+            "hi": "तत्काल आपातकालीन मार्गदर्शन (112)",
+            "kn": "ತಕ್ಷಣದ ತುರ್ತು ಮಾರ್ಗದರ್ಶನ (112)"
+          },
+          "description": {
+            "en": "Clear steps when someone cannot stay safe right now.",
+            "hi": "जब कोई अभी सुरक्षित नहीं रह सकता हो, तब अपनाने योग्य स्पष्ट कदम।",
+            "kn": "ಯಾರಾದರೂ ಈ ಕ್ಷಣದಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿರಲು ಸಾಧ್ಯವಾಗದಿದ್ದಾಗ ಅನುಸರಿಸಬೇಕಾದ ಸ್ಪಷ್ಟ ಕ್ರಮಗಳು."
+          },
+          "route": "/emergency",
+          "actionLabel": {
+            "en": "Open Emergency Support",
+            "hi": "आपातकालीन सहायता खोलें",
+            "kn": "ತುರ್ತು ಬೆಂಬಲ ತೆರೆಯಿರಿ"
+          }
+        }
+      ]
+    }
+  ]
+}
