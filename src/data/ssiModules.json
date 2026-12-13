@@ -1,0 +1,90 @@
+[
+  {
+    "id": "exam-setback-reset",
+    "durationMinutes": 15,
+    "evidenceBasis": "Project YES (Saying-Is-Believing) + WHO Doing What Matters (Unhooking)",
+    "titles": {
+      "en": "Exam & Setback Reset (15-Min Single Session)",
+      "hi": "परीक्षा और असफलता का दबाव कम करें (15 मिनट का सत्र)",
+      "kn": "ಪರೀಕ್ಷೆ ಮತ್ತು ಹಿನ್ನಡೆಯ ಒತ್ತಡ ಕಡಿಮೆ ಮಾಡಿ (15 ನಿಮಿಷದ ಅವಧಿ)"
+    },
+    "vignette": {
+      "en": "Aarav scored 40 marks lower on a mock test two weeks before exams. His mind immediately looped: 'I ruined everything, my parents will never forgive me.' When he froze for 3 days, the panic made recall even worse—not because he forgot the syllabus, but because acute stress hijacks working memory.",
+      "hi": "परीक्षा से दो हफ्ते पहले मॉक टेस्ट में कम नंबर आने पर आरव के दिमाग में एक ही बात घूमने लगी—'सब खत्म हो गया, घरवाले निराश हो जाएंगे।' तीन दिन तक घबराहट के कारण उसे पढ़ा हुआ भी याद नहीं आया—इसलिए नहीं कि वह भूल गया था, बल्कि इसलिए कि अत्यधिक तनाव दिमाग की याददाश्त (working memory) को रोक देता है।",
+      "kn": "ಪರೀಕ್ಷೆಗೆ ಎರಡು ವಾರ ಮೊದಲು ಮಾಕ್ ಟೆಸ್ಟ್‌ನಲ್ಲಿ ಕಡಿಮೆ ಅಂಕ ಬಂದಾಗ ಆರವ್ ಮನಸ್ಸಿನಲ್ಲಿ 'ಎಲ್ಲವೂ ಮುಗಿಯಿತು, ಪೋಷಕರಿಗೆ ನಿರಾಸೆಯಾಗುತ್ತದೆ' ಎಂಬ ಯೋಚನೆ ಸುತ್ತತೊಡಗಿತು. ತೀವ್ರ ಒತ್ತಡವು ಮೆದುಳಿನ ನೆನಪಿನ ಶಕ್ತಿಯನ್ನು (working memory) ತಾತ್ಕಾಲಿಕವಾಗಿ ತಡೆಯುತ್ತದೆ—ಅದು ನಿಮ್ಮ ಸಾಮರ್ಥ್ಯದ ಕೊರತೆಯಲ್ಲ."
+    },
+    "skill": {
+      "name": {
+        "en": "WHO Unhooking: Name the Thought, Shrink the Loop",
+        "hi": "विचारों के जाल से बाहर निकलना (WHO तकनीक)",
+        "kn": "ಯೋಚನೆಗಳ ಸುಳಿಯಿಂದ ಹೊರಬರುವುದು (WHO ತಂತ್ರ)"
+      },
+      "steps": {
+        "en": [
+          "Notice the harsh thought ('I am going to fail everything').",
+          "Add six words in front of it: 'I am having the thought that...'",
+          "Pick ONE 15-minute physical or study micro-action you can control tonight—not the whole syllabus."
+        ],
+        "hi": [
+          "कठोर विचार को पहचानें ('मैं सब कुछ बर्बाद कर दूँगा')।",
+          "उसके आगे जोड़ें: 'मेरे मन में अभी यह विचार आ रहा है कि...'",
+          "आज रात पूरे सिलेबस की नहीं, बस एक 15 मिनट के छोटे कदम की योजना बनाएं।"
+        ],
+        "kn": [
+          "ಕಠಿಣ ಯೋಚನೆಯನ್ನು ಗುರುತಿಸಿ ('ನಾನು ಎಲ್ಲದರಲ್ಲೂ ಸೋಲುತ್ತೇನೆ').",
+          "ಅದರ ಮುಂದೆ ಸೇರಿಸಿ: 'ನನ್ನ ಮನಸ್ಸಿನಲ್ಲಿ ಈಗ ಈ ಯೋಚನೆ ಬರುತ್ತಿದೆ...'",
+          "ಇಂದು ರಾತ್ರಿ ಇಡೀ ಪಠ್ಯಕ್ರಮವಲ್ಲ, ಕೇವಲ 15 ನಿಮಿಷದ ಒಂದು ಸಣ್ಣ ಹೆಜ್ಜೆಯನ್ನು ಆರಿಸಿ."
+        ]
+      }
+    },
+    "sayingIsBelievingPrompt": {
+      "en": "Imagine a younger student (Class 11 or 1st year) just got a bad test score and is staring at their desk at midnight. Write 2–3 sentences explaining why panic blocks recall and one tiny step they can take tonight:",
+      "hi": "कल्पना करें कि कोई छोटा छात्र कम नंबर आने के बाद आधी रात को परेशान बैठा है। उसे 2–3 वाक्यों में समझाएं कि घबराहट से याददाश्त क्यों अटकती है और आज रात वह कौन-सा एक छोटा कदम उठा सकता है:",
+      "kn": "ಒಬ್ಬ ಕಿರಿಯ ವಿದ್ಯಾರ್ಥಿ ಕಡಿಮೆ ಅಂಕ ಬಂದು ಮಧ್ಯರಾತ್ರಿ ಕಂಗಾಲಾಗಿದ್ದಾನೆ ಎಂದು ಭಾವಿಸಿ. ಒತ್ತಡವು ನೆನಪನ್ನು ಹೇಗೆ ತಡೆಯುತ್ತದೆ ಮತ್ತು ಇಂದು ರಾತ್ರಿ ಅವರು ತೆಗೆದುಕೊಳ್ಳಬಹುದಾದ ಒಂದು ಸಣ್ಣ ಹೆಜ್ಜೆಯನ್ನು 2–3 ವಾಕ್ಯಗಳಲ್ಲಿ ಬರೆಯಿರಿ:"
+    }
+  },
+  {
+    "id": "sleep-spiral-reset",
+    "durationMinutes": 15,
+    "evidenceBasis": "Tele-MANAS Top Presenting Complaint (Sleep) + CBT-I Stimulus Control + Saying-Is-Believing",
+    "titles": {
+      "en": "2 AM Sleep Spiral Reset (15-Min Single Session)",
+      "hi": "रात 2 बजे की नींद और बेचैनी का समाधान (15 मिनट का सत्र)",
+      "kn": "ರಾತ್ರಿ 2 ಗಂಟೆಯ ನಿದ್ರಾಹೀನತೆ ಮತ್ತು ಆತಂಕದ ಪರಿಹಾರ (15 ನಿಮಿಷದ ಅವಧಿ)"
+    },
+    "vignette": {
+      "en": "Meera lay awake at 2:15 AM checking the clock every 10 minutes: 'If I don't sleep now, tomorrow is ruined.' Trying harder to force sleep raises adrenaline—turning the bed itself into a stress trigger.",
+      "hi": "मीरा रात 2:15 बजे हर 10 मिनट में घड़ी देख रही थी—'अगर अभी नींद नहीं आई तो कल का दिन खराब हो जाएगा।' नींद को जबरदस्ती लाने की कोशिश से शरीर में एड्रेनालिन और बढ़ जाता है।",
+      "kn": "ಮೀರಾ ರಾತ್ರಿ 2:15ಕ್ಕೆ ಪ್ರತಿ 10 ನಿಮಿಷಕ್ಕೊಮ್ಮೆ ಗಡಿಯಾರ ನೋಡುತ್ತಿದ್ದರು—'ಈಗ ನಿದ್ರೆ ಬರದಿದ್ದರೆ ನಾಳೆ ಹಾಳಾಗುತ್ತದೆ.' ಬಲವಂತವಾಗಿ ನಿದ್ರಿಸಲು ಪ್ರಯತ್ನಿಸುವುದರಿಂದ ದೇಹದ ಒತ್ತಡ ಇನ್ನಷ್ಟು ಹೆಚ್ಚಾಗುತ್ತದೆ."
+    },
+    "skill": {
+      "name": {
+        "en": "Cognitive Parking + Rest-Over-Sleep Shift",
+        "hi": "विचारों को कागज पर उतारना और शांत आराम",
+        "kn": "ಯೋಚನೆಗಳನ್ನು ಬರೆದಿಡುವುದು ಮತ್ತು ಶಾಂತ ವಿಶ್ರಾಂತಿ"
+      },
+      "steps": {
+        "en": [
+          "Stop clock-watching: turn the phone screen face down.",
+          "Tell yourself: 'Quiet physical rest still restores my body even before sleep arrives.'",
+          "Do 6 slow extended exhales (inhale 4s, exhale 6s) and park tomorrow's worries for 9 AM."
+        ],
+        "hi": [
+          "बार-बार घड़ी देखना बंद करें और फोन उल्टा रख दें।",
+          "खुद से कहें: 'नींद आने से पहले शांत लेटे रहना भी शरीर को आराम देता है।'",
+          "6 बार धीमी और लंबी सांस छोड़ें (4 सेकंड अंदर, 6 सेकंड बाहर)।"
+        ],
+        "kn": [
+          "ಪದೇ ಪದೇ ಗಡಿಯಾರ ನೋಡುವುದನ್ನು ನಿಲ್ಲಿಸಿ, ಫೋನ್ ಕೆಳಗಿಡಿ.",
+          "ನಿಮಗೆ ನೀವೇ ಹೇಳಿಕೊಳ್ಳಿ: 'ನಿದ್ರೆ ಬರುವ ಮೊದಲೇ ಶಾಂತವಾಗಿ ವಿಶ್ರಾಂತಿ ಪಡೆಯುವುದೂ ದೇಹಕ್ಕೆ ಶಕ್ತಿ ನೀಡುತ್ತದೆ.'",
+          "6 ಬಾರಿ ನಿಧಾನವಾಗಿ ಉಸಿರು ಬಿಡಿ (4 ಸೆಕೆಂಡ್ ಒಳಗೆ, 6 ಸೆಕೆಂಡ್ ಹೊರಗೆ)."
+        ]
+      }
+    },
+    "sayingIsBelievingPrompt": {
+      "en": "Write 2–3 calm sentences to a friend who is wide awake at 2 AM panicking about tomorrow:",
+      "hi": "अपने किसी दोस्त के लिए 2–3 शांत वाक्य लिखें जो रात 2 बजे कल की चिंता में जाग रहा है:",
+      "kn": "ರಾತ್ರಿ 2 ಗಂಟೆಗೆ ನಾಳೆಯ ಚಿಂತೆಯಲ್ಲಿ ಎಚ್ಚರವಾಗಿರುವ ಸ್ನೇಹಿತನಿಗೆ 2–3 ಸಮಾಧಾನದ ವಾಕ್ಯಗಳನ್ನು ಬರೆಯಿರಿ:"
+    }
+  }
+]
