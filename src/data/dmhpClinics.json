@@ -1,0 +1,107 @@
+{
+  "nationalPortals": [
+    {
+      "id": "nimhans-raah",
+      "name": "NIMHANS RAAH National Mental Health Directory",
+      "url": "https://raah.nimhans.ac.in/",
+      "description": "Official NIMHANS directory of verified mental healthcare centers, hospitals, and professionals across India.",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "telemanas-portal",
+      "name": "Tele-MANAS Video Consult & App Portal",
+      "url": "https://telemanas.mohfw.gov.in/",
+      "description": "Official MoHFW platform for free Tier-1 counseling, Tier-2 video specialist referrals, and Manoashraya directory.",
+      "lastVerified": "2026-12-13"
+    },
+    {
+      "id": "esanjeevani",
+      "name": "eSanjeevani National Telemedicine (MoHFW)",
+      "url": "https://esanjeevani.mohfw.gov.in/",
+      "description": "Free Government of India doctor and specialist OPD teleconsultation.",
+      "lastVerified": "2026-12-13"
+    }
+  ],
+  "clinics": [
+    {
+      "id": "karnataka-nimhans",
+      "state": "Karnataka",
+      "city": "Bengaluru",
+      "facility": "NIMHANS Hospital & NIMHANS Centre for Well Being (NCWB)",
+      "cost": "Free / Nominal Government Fee",
+      "phone": "080-26995100",
+      "opdHours": "Mon–Sat Morning OPD (24x7 Emergency Casualty)",
+      "sourceUrl": "https://www.nimhans.ac.in/"
+    },
+    {
+      "id": "karnataka-dmhp",
+      "state": "Karnataka",
+      "city": "All 31 Districts (Manochaitanya)",
+      "facility": "Karnataka Manochaitanya DMHP District Hospital Clinics",
+      "cost": "Free Government Service",
+      "phone": "14416",
+      "opdHours": "Tuesdays (Taluk clinics) & District Hospital OPD days",
+      "sourceUrl": "https://telemanas.mohfw.gov.in/"
+    },
+    {
+      "id": "delhi-ihbas",
+      "state": "Delhi",
+      "city": "New Delhi",
+      "facility": "IHBAS (Institute of Human Behaviour & Allied Sciences) & AIIMS Psychiatry OPD",
+      "cost": "Free / Nominal Government Fee",
+      "phone": "14416",
+      "opdHours": "Mon–Sat OPD (24x7 Emergency)",
+      "sourceUrl": "https://raah.nimhans.ac.in/"
+    },
+    {
+      "id": "maharashtra-dmhp",
+      "state": "Maharashtra",
+      "city": "Mumbai / Pune / Nagpur",
+      "facility": "KEM / Sion / Sassoon General Hospital Psychiatry OPD & State DMHP",
+      "cost": "Free / Nominal Government Fee",
+      "phone": "14416",
+      "opdHours": "Mon–Sat Morning OPD",
+      "sourceUrl": "https://raah.nimhans.ac.in/"
+    },
+    {
+      "id": "tamilnadu-imh",
+      "state": "Tamil Nadu",
+      "city": "Chennai & All Districts",
+      "facility": "Institute of Mental Health (IMH Kilpauk) & District DMHP Units",
+      "cost": "Free Government Service",
+      "phone": "14416",
+      "opdHours": "Mon–Sat OPD (24x7 Emergency)",
+      "sourceUrl": "https://raah.nimhans.ac.in/"
+    },
+    {
+      "id": "rajasthan-kota",
+      "state": "Rajasthan",
+      "city": "Kota / Jaipur",
+      "facility": "MBS Government Hospital Psychiatry Dept (Kota) & SMS Medical College (Jaipur)",
+      "cost": "Free Government Service",
+      "phone": "14416",
+      "opdHours": "Mon–Sat OPD",
+      "sourceUrl": "https://raah.nimhans.ac.in/"
+    },
+    {
+      "id": "telangana-imh",
+      "state": "Telangana",
+      "city": "Hyderabad",
+      "facility": "Institute of Mental Health (Erragadda) & Gandhi Hospital Psychiatry OPD",
+      "cost": "Free Government Service",
+      "phone": "14416",
+      "opdHours": "Mon–Sat OPD",
+      "sourceUrl": "https://raah.nimhans.ac.in/"
+    },
+    {
+      "id": "westbengal-iop",
+      "state": "West Bengal",
+      "city": "Kolkata",
+      "facility": "Institute of Psychiatry (IPGME&R SSKM) & State DMHP",
+      "cost": "Free Government Service",
+      "phone": "14416",
+      "opdHours": "Mon–Sat OPD",
+      "sourceUrl": "https://raah.nimhans.ac.in/"
+    }
+  ]
+}

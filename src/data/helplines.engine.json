@@ -1,0 +1,415 @@
+[
+  {
+    "id": "tele-manas",
+    "name": "Tele-MANAS (National Tele Mental Health Programme)",
+    "providerType": "Government of India (MoHFW / NIMHANS Apex)",
+    "scope": "Pan-India",
+    "state": "All India",
+    "city": "All India",
+    "phone": "14416",
+    "alternatePhone": "1800-891-4416",
+    "channels": [
+      "call",
+      "video-app"
+    ],
+    "hours": {
+      "type": "24x7"
+    },
+    "languages": [
+      "English",
+      "Hindi",
+      "Kannada",
+      "Tamil",
+      "Telugu",
+      "Marathi",
+      "Bengali",
+      "20 Indian Languages"
+    ],
+    "priority": 1,
+    "statutory": true,
+    "sourceUrl": "https://telemanas.mohfw.gov.in/",
+    "lastVerified": "2026-12-13",
+    "whatHappens": [
+      "An automated menu lets you pick your state and preferred language.",
+      "A trained Tier-1 counselor answers—you do not have to share your full name or college.",
+      "If needed, they can connect you to a Tier-2 specialist or video consultation via the Tele-MANAS app."
+    ],
+    "starterScript": {
+      "en": "Hi, I'm feeling overwhelmed and I'd prefer to stay anonymous. I just need someone to talk through tonight with me.",
+      "hi": "नमस्ते, मैं अभी बहुत घबराया/परेशान महसूस कर रहा हूँ और अपना नाम नहीं बताना चाहता। क्या आप कुछ मिनट मेरी बात सुन सकते हैं?",
+      "kn": "ನಮಸ್ಕಾರ, ನನಗೆ ಈಗ ತುಂಬಾ ಒತ್ತಡ ಅನಿಸುತ್ತಿದೆ. ನನ್ನ ಹೆಸರು ಹೇಳದೆ ಸ್ವಲ್ಪ ಹೊತ್ತು ಮಾತನಾಡಬಹುದೇ?"
+    }
+  },
+  {
+    "id": "erss-112",
+    "name": "ERSS Emergency Response (incl. Namma 112 Bengaluru)",
+    "providerType": "Government Emergency Response",
+    "scope": "Pan-India",
+    "state": "All India",
+    "city": "All India",
+    "phone": "112",
+    "channels": [
+      "call",
+      "sms"
+    ],
+    "hours": {
+      "type": "24x7"
+    },
+    "languages": [
+      "English",
+      "Hindi",
+      "Kannada",
+      "Regional State Languages"
+    ],
+    "priority": 1,
+    "statutory": true,
+    "sourceUrl": "https://112.gov.in/",
+    "lastVerified": "2026-12-13",
+    "whatHappens": [
+      "State emergency dispatch picks up immediately for imminent physical safety risks.",
+      "In Bengaluru/Karnataka, Namma 112 coordinates with mental health support where appropriate."
+    ],
+    "starterScript": {
+      "en": "I need immediate safety help at my current location. Someone here is in acute danger.",
+      "hi": "मुझे अभी तुरंत मदद चाहिए। यहाँ एक व्यक्ति खतरे में है।",
+      "kn": "ನನಗೆ ತಕ್ಷಣ ತುರ್ತು ಸಹಾಯ ಬೇಕಾಗಿದೆ. ಇಲ್ಲಿ ಒಬ್ಬರು ಅಪಾಯದಲ್ಲಿದ್ದಾರೆ."
+    }
+  },
+  {
+    "id": "women-181",
+    "name": "Women Helpline (Universalisation of Women Helpline)",
+    "providerType": "Government of India (MWCD)",
+    "scope": "Pan-India",
+    "state": "All India",
+    "city": "All India",
+    "phone": "181",
+    "channels": [
+      "call"
+    ],
+    "hours": {
+      "type": "24x7"
+    },
+    "languages": [
+      "English",
+      "Hindi",
+      "Kannada",
+      "Regional State Languages"
+    ],
+    "priority": 2,
+    "statutory": true,
+    "sourceUrl": "https://wcd.gov.in/",
+    "lastVerified": "2026-12-13",
+    "whatHappens": [
+      "Connects women facing distress, domestic violence, or harassment to One Stop Centres (Sakhi) and counseling."
+    ],
+    "starterScript": {
+      "en": "Hello, I am calling 181 for confidential guidance and support regarding my safety.",
+      "hi": "नमस्ते, मैं अपनी सुरक्षा और गोपनीय सहायता के लिए 181 पर कॉल कर रही हूँ।",
+      "kn": "ನಮಸ್ಕಾರ, ನನ್ನ ಸುರಕ್ಷತೆ ಮತ್ತು ಗೌಪ್ಯ ಸಹಾಯಕ್ಕಾಗಿ 181 ಗೆ ಕರೆ ಮಾಡುತ್ತಿದ್ದೇನೆ."
+    }
+  },
+  {
+    "id": "childline-1098",
+    "name": "Child Helpline (Mission Vatsalya)",
+    "providerType": "Government of India (MWCD)",
+    "scope": "Pan-India",
+    "state": "All India",
+    "city": "All India",
+    "phone": "1098",
+    "channels": [
+      "call"
+    ],
+    "hours": {
+      "type": "24x7"
+    },
+    "languages": [
+      "English",
+      "Hindi",
+      "Kannada",
+      "Regional Languages"
+    ],
+    "priority": 2,
+    "statutory": true,
+    "sourceUrl": "https://wcd.gov.in/",
+    "lastVerified": "2026-12-13",
+    "whatHappens": [
+      "Free 24x7 emergency and emotional support for anyone under 18 or adults calling about a child."
+    ],
+    "starterScript": {
+      "en": "Hi, I am under 18 and going through a really hard situation. I need safe advice.",
+      "hi": "नमस्ते, मेरी उम्र 18 से कम है और मुझे सुरक्षित सलाह और मदद चाहिए।",
+      "kn": "ನಮಸ್ಕಾರ, ನನಗೆ 18 ವರ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ ವಯಸ್ಸಾಗಿದೆ. ನನಗೆ ಸುರಕ್ಷಿತ ಸಹಾಯ ಬೇಕು."
+    }
+  },
+  {
+    "id": "kiran",
+    "name": "KIRAN Mental Health Rehabilitation Helpline",
+    "providerType": "Government of India (DEPwD / MSJE)",
+    "scope": "Pan-India",
+    "state": "All India",
+    "city": "All India",
+    "phone": "1800-599-0019",
+    "channels": [
+      "call"
+    ],
+    "hours": {
+      "type": "24x7"
+    },
+    "languages": [
+      "English",
+      "Hindi",
+      "Kannada",
+      "Tamil",
+      "Telugu",
+      "Marathi",
+      "Gujarati",
+      "13 Languages"
+    ],
+    "priority": 3,
+    "statutory": true,
+    "sourceUrl": "https://depwd.gov.in/",
+    "lastVerified": "2026-12-13",
+    "whatHappens": [
+      "Provides early screening, psychological first aid, and referral support in 13 Indian languages."
+    ],
+    "starterScript": {
+      "en": "Hello, I'm experiencing persistent stress and sleep trouble and would like guidance.",
+      "hi": "नमस्ते, मुझे लगातार तनाव और नींद की समस्या हो रही है, क्या आप मार्गदर्शन कर सकते हैं?",
+      "kn": "ನಮಸ್ಕಾರ, ನನಗೆ ಸತತ ಒತ್ತಡ ಮತ್ತು ನಿದ್ರೆಯ ಸಮಸ್ಯೆ ಇದೆ, ಮಾರ್ಗದರ್ಶನ ಬೇಕಾಗಿದೆ."
+    }
+  },
+  {
+    "id": "nimhans-bengaluru",
+    "name": "NIMHANS Bengaluru (Enquiry & Emergency Psychiatry)",
+    "providerType": "Institute of National Importance (MoHFW)",
+    "scope": "State / City",
+    "state": "Karnataka",
+    "city": "Bengaluru",
+    "phone": "080-26995100",
+    "alternatePhone": "080-26995200",
+    "channels": [
+      "call",
+      "walk-in"
+    ],
+    "hours": {
+      "type": "24x7"
+    },
+    "languages": [
+      "Kannada",
+      "English",
+      "Hindi",
+      "Tamil",
+      "Telugu"
+    ],
+    "priority": 2,
+    "statutory": false,
+    "sourceUrl": "https://www.nimhans.ac.in/contact-us",
+    "lastVerified": "2026-12-13",
+    "whatHappens": [
+      "Hospital enquiry and 24x7 Emergency Psychiatry Casualty at Hosur Road, Bengaluru.",
+      "OPD registration runs Monday–Saturday mornings (check official portal before travel)."
+    ],
+    "starterScript": {
+      "en": "Hello, I'd like information on NIMHANS outpatient mental health registration or emergency psychiatry.",
+      "hi": "नमस्ते, मुझे निमहंस (NIMHANS) के ओपीडी या आपातकालीन मानसिक स्वास्थ्य सेवा की जानकारी चाहिए।",
+      "kn": "ನಮಸ್ಕಾರ, ನಿಮ್ಹಾನ್ಸ್ (NIMHANS) ಹೊರರೋಗಿ ವಿಭಾಗ ಅಥವಾ ತುರ್ತು ಮಾನಸಿಕ ಆರೋಗ್ಯ ಸೇವೆಯ ಮಾಹಿತಿ ಬೇಕಿತ್ತು."
+    }
+  },
+  {
+    "id": "tiss-icall",
+    "name": "iCALL Psychosocial Helpline (TISS)",
+    "providerType": "Academic Institution (Tata Institute of Social Sciences)",
+    "scope": "Pan-India",
+    "state": "Maharashtra",
+    "city": "Mumbai (Pan-India)",
+    "phone": "9152987821",
+    "email": "icall@tiss.ac.in",
+    "channels": [
+      "call",
+      "email"
+    ],
+    "hours": {
+      "type": "scheduled",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "startHour": 8,
+      "endHour": 21
+    },
+    "languages": [
+      "English",
+      "Hindi",
+      "Marathi",
+      "Gujarati",
+      "Bengali",
+      "Tamil",
+      "Kannada"
+    ],
+    "priority": 3,
+    "statutory": false,
+    "sourceUrl": "https://icallhelpline.org/",
+    "lastVerified": "2026-12-13",
+    "whatHappens": [
+      "Answered by trained postgraduate counseling psychologists (Mon–Sat, 8 AM – 9 PM IST).",
+      "Email support (icall@tiss.ac.in) works well if you cannot speak aloud in a shared room."
+    ],
+    "starterScript": {
+      "en": "Hi, I'm reaching out to iCALL because I've been feeling overwhelmed and need non-judgmental support.",
+      "hi": "नमस्ते, मैं बहुत तनाव में हूँ और बिना किसी झिझक के अपनी बात साझा करना चाहता हूँ।",
+      "kn": "ನಮಸ್ಕಾರ, ನಾನು ತುಂಬಾ ಒತ್ತಡದಲ್ಲಿದ್ದೇನೆ ಮತ್ತು ಸಮಾಲೋಚನೆ ಬೇಕಾಗಿದೆ."
+    }
+  },
+  {
+    "id": "sneha-india",
+    "name": "Sneha India Suicide Prevention Centre",
+    "providerType": "Verified NGO (Chennai)",
+    "scope": "Pan-India",
+    "state": "Tamil Nadu",
+    "city": "Chennai (Pan-India)",
+    "phone": "044-24640050",
+    "email": "help@snehaindia.org",
+    "channels": [
+      "call",
+      "email"
+    ],
+    "hours": {
+      "type": "24x7"
+    },
+    "languages": [
+      "English",
+      "Tamil",
+      "Hindi"
+    ],
+    "priority": 3,
+    "statutory": false,
+    "sourceUrl": "https://snehaindia.org/",
+    "lastVerified": "2026-12-13",
+    "whatHappens": [
+      "Confidential, volunteer-run emotional listening line operating 24x7. Also responds to email if you can't speak aloud."
+    ],
+    "starterScript": {
+      "en": "Hello, I'm going through a dark moment tonight and just need someone to listen.",
+      "hi": "नमस्ते, आज रात मुझे बहुत भारी लग रहा है और मुझे बस किसी से बात करनी है।",
+      "kn": "ನಮಸ್ಕಾರ, ನನಗೆ ಇಂದು ರಾತ್ರಿ ತುಂಬಾ ಕಷ್ಟವಾಗುತ್ತಿದೆ, ಸ್ವಲ್ಪ ಮಾತನಾಡಲು ಯಾರಾದರೂ ಬೇಕು."
+    }
+  },
+  {
+    "id": "vandrevala",
+    "name": "Vandrevala Foundation Mental Health Helpline",
+    "providerType": "Verified NGO",
+    "scope": "Pan-India",
+    "state": "All India",
+    "city": "All India",
+    "phone": "+919999666555",
+    "whatsapp": "919999666555",
+    "channels": [
+      "call",
+      "whatsapp"
+    ],
+    "hours": {
+      "type": "24x7"
+    },
+    "languages": [
+      "English",
+      "Hindi",
+      "Marathi",
+      "Gujarati",
+      "Tamil",
+      "Telugu",
+      "Kannada"
+    ],
+    "priority": 3,
+    "statutory": false,
+    "sourceUrl": "https://www.vandrevalafoundation.com/",
+    "lastVerified": "2026-12-13",
+    "whatHappens": [
+      "Supports both phone calls and WhatsApp chat—useful when you are in a shared room and cannot speak out loud."
+    ],
+    "starterScript": {
+      "en": "Hi, I can't talk out loud right now because people are nearby, can we chat over text?",
+      "hi": "नमस्ते, अभी घर में लोग पास हैं इसलिए मैं बोल नहीं सकता, क्या हम मैसेज पर बात कर सकते हैं?",
+      "kn": "ನಮಸ್ಕಾರ, ಈಗ ನಾನು ಜೋರಾಗಿ ಮಾತನಾಡಲು ಆಗುತ್ತಿಲ್ಲ, ದಯವಿಟ್ಟು ಮೆಸೇಜ್ ಮೂಲಕ ಮಾತನಾಡಬಹುದೇ?"
+    }
+  },
+  {
+    "id": "mitram-bengaluru",
+    "name": "Mitram Foundation",
+    "providerType": "Verified NGO (Bengaluru)",
+    "scope": "State / City",
+    "state": "Karnataka",
+    "city": "Bengaluru",
+    "phone": "080-25722573",
+    "channels": [
+      "call"
+    ],
+    "hours": {
+      "type": "scheduled",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "startHour": 10,
+      "endHour": 16
+    },
+    "languages": [
+      "English",
+      "Kannada",
+      "Hindi",
+      "Tamil",
+      "Telugu"
+    ],
+    "priority": 4,
+    "statutory": false,
+    "sourceUrl": "https://www.mitramfoundation.org/",
+    "lastVerified": "2026-12-13",
+    "whatHappens": [
+      "Bengaluru-based emotional support helpline open 10 AM – 4 PM IST daily."
+    ],
+    "starterScript": {
+      "en": "Hello, I'm calling from Bengaluru and would like to talk to a listener.",
+      "hi": "नमस्ते, मैं अपनी परेशानी साझा करने के लिए कॉल कर रहा हूँ।",
+      "kn": "ನಮಸ್ಕಾರ, ನಾನು ಬೆಂಗಳೂರಿನಿಂದ ಕರೆ ಮಾಡುತ್ತಿದ್ದೇನೆ, ಸ್ವಲ್ಪ ಮಾತನಾಡಬಹುದೇ?"
+    }
+  },
+  {
+    "id": "aasra",
+    "name": "AASRA Suicide Prevention & Counseling",
+    "providerType": "Verified NGO",
+    "scope": "Pan-India",
+    "state": "Maharashtra",
+    "city": "Navi Mumbai (Pan-India)",
+    "phone": "+919820466726",
+    "channels": [
+      "call"
+    ],
+    "hours": {
+      "type": "24x7"
+    },
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "priority": 4,
+    "statutory": false,
+    "sourceUrl": "http://www.aasra.info/",
+    "lastVerified": "2026-12-13",
+    "whatHappens": [
+      "Confidential 24x7 crisis listening line run by trained volunteers."
+    ],
+    "starterScript": {
+      "en": "Hello, I am feeling hopeless right now and need someone to stay on the line with me.",
+      "hi": "नमस्ते, मुझे अभी बहुत निराशा लग रही है और मैं किसी से बात करना चाहता हूँ।",
+      "kn": "ನಮಸ್ಕಾರ, ನನಗೆ ಈಗ ತುಂಬಾ ನಿರಾಶೆ ಅನಿಸುತ್ತಿದೆ, ದಯವಿಟ್ಟು ಸ್ವಲ್ಪ ಹೊತ್ತು ಮಾತನಾಡಿ."
+    }
+  }
+]

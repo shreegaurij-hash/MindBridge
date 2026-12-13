@@ -1,0 +1,35 @@
+{
+  "format": "audio/ogg; codecs=opus",
+  "fallbackFormat": "audio/mpeg",
+  "maxFileSizeKb": 200,
+  "clips": [
+    {
+      "id": "grounding-60s",
+      "durationSec": 60,
+      "files": {
+        "en": "/audio/grounding-60s-en.opus",
+        "hi": "/audio/grounding-60s-hi.opus",
+        "kn": "/audio/grounding-60s-kn.opus"
+      },
+      "fallbackCaption": {
+        "en": "Drop your shoulders. Feel your feet on the floor. Breathe in slowly for 4... and out for 6.",
+        "hi": "अपने कंधों को ढीला छोड़ें। जमीन पर अपने पैरों को महसूस करें। धीरे से 4 तक सांस लें... और 6 तक छोड़ें।",
+        "kn": "ನಿಮ್ಮ ಭುಜಗಳನ್ನು ಸಡಿಲಗೊಳಿಸಿ. ನೆಲದ ಮೇಲೆ ನಿಮ್ಮ ಪಾದಗಳನ್ನು ಅನುಭವಿಸಿ. ನಿಧಾನವಾಗಿ 4 ರವರೆಗೆ ಉಸಿರು ತೆಗೆದುಕೊಳ್ಳಿ... 6 ರವರೆಗೆ ಬಿಡಿ."
+      }
+    },
+    {
+      "id": "dwm-unhooking-90s",
+      "durationSec": 90,
+      "files": {
+        "en": "/audio/dwm-unhooking-90s-en.opus",
+        "hi": "/audio/dwm-unhooking-90s-hi.opus",
+        "kn": "/audio/dwm-unhooking-90s-kn.opus"
+      },
+      "fallbackCaption": {
+        "en": "Notice the storm of thoughts without fighting it. Name it gently: I am having a stressful thought. Come back to one thing you can touch right now.",
+        "hi": "विचारों के तूफान से लड़े बिना उसे बस देखें। खुद से कहें—यह बस एक तनाव भरा विचार है। अब अपने हाथ से किसी एक चीज को छूकर वर्तमान में लौट आएं।",
+        "kn": "ಯೋಚನೆಗಳ ಬಿರುಗಾಳಿಯೊಂದಿಗೆ ಹೋರಾಡದೆ ಅದನ್ನು ಗಮನಿಸಿ. ಇದು ಕೇವಲ ಒತ್ತಡದ ಯೋಚನೆ ಎಂದು ಗುರುತಿಸಿ, ಈಗ ನಿಮ್ಮ ಕೈಗೆ ಸಿಗುವ ಒಂದು ವಸ್ತುವನ್ನು ಸ್ಪರ್ಶಿಸಿ."
+      }
+    }
+  ]
+}

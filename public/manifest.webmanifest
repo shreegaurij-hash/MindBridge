@@ -1,0 +1,37 @@
+{
+  "name": "MindBridge \u2014 Mental Health Support & Focus Toolkit",
+  "short_name": "MindBridge",
+  "description": "Offline-first Indian mental health support, 15-minute single-session tools, and verified 14416 Tele-MANAS helpline directory.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f766e",
+  "lang": "en-IN",
+  "categories": [
+    "health",
+    "education",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
